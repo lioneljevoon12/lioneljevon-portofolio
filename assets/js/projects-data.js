@@ -276,12 +276,12 @@ const PROJECTS_DATA = [
     tech: ["Laravel (PHP)", "Blade", "JavaScript", "Tailwind CSS", "MySQL"],
     tags: ["Website", "Laravel", "PHP", "Blade", "Tailwind CSS", "Campus Project", "Social"],
     summary: {
-      id: "Platform komunitas kampus UNESA untuk mendata, merawat, dan memfasilitasi adopsi kucing terlantar.",
-      en: "Campus community platform to catalog, care for stray cats, and coordinate adoptions at UNESA."
+      id: "Platform komunitas kampus untuk mendata, merawat, dan memfasilitasi adopsi kucing terlantar.",
+      en: "Campus community platform to catalog, care for stray cats, and coordinate adoptions."
     },
     description: {
-      id: "Inisiatif web berbasis kepedulian satwa di lingkungan Universitas Negeri Surabaya. Dibangun menggunakan framework Laravel (PHP), Blade templating, dan Tailwind CSS untuk mendata populasi kucing kampus, mencatat status vaksinasi, dan membuka jalur adopsi yang bertanggung jawab.",
-      en: "An animal welfare web platform launched for the Universitas Negeri Surabaya campus. Engineered with Laravel (PHP), Blade templates, and Tailwind CSS to help students catalog resident cats, record medical histories, and coordinate safe adoptions."
+      id: "Inisiatif web berbasis kepedulian satwa di lingkungan kampus. Dibangun menggunakan framework Laravel (PHP), Blade templating, dan Tailwind CSS untuk mendata populasi kucing kampus, mencatat status vaksinasi, dan membuka jalur adopsi yang bertanggung jawab.",
+      en: "An animal welfare web platform launched for a university campus. Engineered with Laravel (PHP), Blade templates, and Tailwind CSS to help students catalog resident cats, record medical histories, and coordinate safe adoptions."
     },
     keyFeatures: {
       id: [
