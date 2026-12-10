@@ -246,8 +246,81 @@ function initHeroCarousel() {
   start();
 }
 
+// ================= PAGE LOADER (INDEX) =================
+// Shows a short branded splash until the page has really loaded. The hero
+// animations (typewriter, count-up, carousel) wait for it to finish.
+function initPageLoader() {
+  const loader = document.getElementById('page-loader');
+  if (!loader) return;
+
+  const bar = loader.querySelector('[data-loader-bar]');
+  const pct = loader.querySelector('[data-loader-pct]');
+  const MIN_MS = 1100;   // minimum time the splash stays visible
+  const MAX_MS = 6000;   // never keep the visitor waiting longer than this
+  const start = performance.now();
+  const root = document.documentElement;
+
+  let loaded = document.readyState === 'complete';
+  let fontsReady = !document.fonts;
+  let progress = 0;
+  let finished = false;
+
+  root.classList.add('is-loading');
+
+  if (!loaded) window.addEventListener('load', () => { loaded = true; }, { once: true });
+  if (document.fonts) {
+    document.fonts.ready.then(() => { fontsReady = true; });
+    setTimeout(() => { fontsReady = true; }, 2500); // do not wait on slow font requests
+  }
+
+  function render(value) {
+    if (bar) bar.style.transform = `scaleX(${value / 100})`;
+    if (pct) pct.textContent = Math.round(value);
+  }
+
+  function finish() {
+    finished = true;
+    render(100);
+    setTimeout(() => {
+      loader.classList.add('is-hidden');
+      root.classList.remove('is-loading');
+      window.dispatchEvent(new Event('pageLoaderDone'));
+      setTimeout(() => loader.remove(), 800);
+    }, 280);
+  }
+
+  function tick(now) {
+    if (finished) return;
+    const elapsed = now - start;
+    // Ease up to 90% over MIN_MS, then creep slowly while real loading continues
+    const eased = 90 * (1 - Math.pow(1 - Math.min(elapsed / MIN_MS, 1), 3));
+    const creep = elapsed > MIN_MS ? Math.min(8, (elapsed - MIN_MS) / 600) : 0;
+    progress = Math.max(progress, Math.min(eased + creep, 98));
+    render(progress);
+
+    if ((loaded && fontsReady && elapsed >= MIN_MS) || elapsed >= MAX_MS) {
+      finish();
+      return;
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+
+// Runs fn right away, or after the page loader has finished
+function afterPageLoader(fn) {
+  if (document.getElementById('page-loader')) {
+    window.addEventListener('pageLoaderDone', fn, { once: true });
+  } else {
+    fn();
+  }
+}
+
 // ================= DOM READY INIT =================
 document.addEventListener("DOMContentLoaded", () => {
+  // 0. Page loader (index only) — start first
+  initPageLoader();
+
   // 1. Initialize Lucide Icons
   if (window.lucide) {
     window.lucide.createIcons();
@@ -256,14 +329,14 @@ document.addEventListener("DOMContentLoaded", () => {
   // 2. Initialize Theme
   ThemeManager.init();
 
-  // 3. Initialize Typewriter
-  initTypewriter();
+  // 3. Initialize Typewriter (after the loader, so the visitor sees it)
+  afterPageLoader(initTypewriter);
 
-  // 4. Initialize Count-Up Animation
-  initCountUp();
+  // 4. Initialize Count-Up Animation (after the loader, so the visitor sees it)
+  afterPageLoader(initCountUp);
 
   // 4b. Initialize Hero Carousel (index page only)
-  initHeroCarousel();
+  afterPageLoader(initHeroCarousel);
 
   // 5. Sticky & Glassmorphism Header
   const header = document.getElementById("site-header");

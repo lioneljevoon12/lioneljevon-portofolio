@@ -36,6 +36,48 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
+  <!-- Page Loader (critical CSS, kept inline so it paints first) -->
+  <style>
+    html.is-loading { overflow: hidden; }
+    #page-loader {
+      position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+      background: #080D17; color: #e2e8f0;
+      transition: opacity .6s ease, visibility .6s ease;
+      animation: pl-failsafe .4s ease 7s forwards; /* never block the page if JS fails */
+    }
+    #page-loader.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    #page-loader::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 38%, rgba(47,111,237,.22), transparent 46%),
+        radial-gradient(circle at 85% 90%, rgba(245,200,76,.08), transparent 40%);
+    }
+    .pl-box { position: relative; display: flex; flex-direction: column; align-items: center; gap: 14px; width: min(280px, 72vw); }
+    .pl-avatar { position: relative; width: 88px; height: 88px; margin-bottom: 8px; }
+    .pl-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; animation: pl-pulse 1.8s ease-in-out infinite; }
+    .pl-ring {
+      position: absolute; inset: -8px; border-radius: 50%;
+      background: conic-gradient(from 0deg, #2F6FED, #F5C84C, rgba(47,111,237,0) 70%);
+      -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 3px));
+              mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 3px));
+      animation: pl-spin 1.2s linear infinite;
+    }
+    .pl-name { font: 700 24px/1.1 'Outfit', system-ui, sans-serif; color: #fff; letter-spacing: .01em; }
+    .pl-role { font: 500 12px 'JetBrains Mono', ui-monospace, monospace; color: #94a3b8; margin-top: -8px; }
+    .pl-track { width: 100%; height: 4px; border-radius: 999px; background: rgba(255,255,255,.1); overflow: hidden; margin-top: 8px; }
+    .pl-bar { width: 100%; height: 100%; border-radius: inherit; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, #2F6FED, #F5C84C); }
+    .pl-meta { display: flex; justify-content: space-between; width: 100%; font: 500 11px 'JetBrains Mono', ui-monospace, monospace; color: #64748b; }
+    .pl-cursor { animation: blink 1s steps(1) infinite; color: #F5C84C; }
+    @keyframes pl-spin { to { transform: rotate(360deg); } }
+    @keyframes pl-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(.94); } }
+    @keyframes pl-failsafe { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .pl-ring, .pl-avatar img, .pl-cursor { animation: none; }
+      #page-loader { transition-duration: .01s; }
+    }
+  </style>
+  <noscript><style>#page-loader { display: none; }</style></noscript>
+
   <!-- Tailwind CSS (CDN) -->
   <link rel="preconnect" href="https://cdn.tailwindcss.com">
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
@@ -135,6 +177,24 @@
 </head>
 
 <body class="bg-slate-50 text-slate-800 dark:bg-navy-900 dark:text-slate-100 antialiased selection:bg-amber-400 selection:text-navy transition-colors duration-200">
+
+  <!-- ================= PAGE LOADER ================= -->
+  <div id="page-loader" role="status" aria-live="polite">
+    <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Memuat halaman…</span>
+    <div class="pl-box" aria-hidden="true">
+      <div class="pl-avatar">
+        <span class="pl-ring"></span>
+        <img src="assets/img/profile/avatar.webp" alt="" width="96" height="96" decoding="async">
+      </div>
+      <div class="pl-name">Lionel Jevon</div>
+      <div class="pl-role">Software Developer</div>
+      <div class="pl-track"><div class="pl-bar" data-loader-bar></div></div>
+      <div class="pl-meta">
+        <span>loading portfolio<span class="pl-cursor">_</span></span>
+        <span><span data-loader-pct>0</span>%</span>
+      </div>
+    </div>
+  </div>
 
   <!-- ================= NAVBAR ================= -->
   <header id="site-header" class="fixed top-0 inset-x-0 z-50 py-4 transition-all duration-300">
