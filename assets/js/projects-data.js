@@ -1,6 +1,6 @@
 /**
  * Centralized Projects Data for Lionel Jevon's Portfolio
- * 19 Projects across Web, Mobile, and Desktop & CLI
+ * 21 Projects across Web, Mobile, and Desktop & CLI
  * Verified directly against GitHub repositories & actual source code.
  */
 
@@ -709,6 +709,84 @@ const PROJECTS_DATA = [
     github: "https://github.com/lioneljevoon12/Project-Personal/tree/main/Python/Space%20War",
     demo: null,
     image: "assets/img/portfolio/portfolio-10.webp"
+  },
+  {
+    id: "warrantiq",
+    title: "Warrantiq — Warranty & Receipt Vault",
+    category: "mobile",
+    categoryLabel: { id: "Aplikasi Mobile", en: "Mobile Application" },
+    context: "personal",
+    contextLabel: { id: "Utilitas Pribadi", en: "Personal Utility" },
+    award: null,
+    status: null,
+    tech: ["Flutter (Dart)", "Riverpod", "SQLite (sqflite)", "Local Notifications", "fl_chart", "Clean Architecture"],
+    tags: ["Mobile", "Flutter", "Dart", "Riverpod", "SQLite", "Offline-First", "Productivity"],
+    summary: {
+      id: "Aplikasi mobile offline-first untuk menyimpan struk dan melacak masa garansi barang dengan pengingat otomatis.",
+      en: "Offline-first mobile app to store receipts and track product warranty periods with automatic expiry reminders."
+    },
+    description: {
+      id: "Warrantiq adalah brankas digital untuk struk belanja dan garansi barang yang berjalan sepenuhnya offline. Dibangun dengan Flutter (Dart) menggunakan arsitektur berlapis (domain, data, presentation), state management Riverpod, dan penyimpanan lokal SQLite. Pengguna dapat mencatat pembelian beserta lampiran foto struk, memantau sisa masa garansi, dan menerima notifikasi sebelum garansi berakhir.",
+      en: "Warrantiq is a fully offline digital vault for purchase receipts and product warranties. Built with Flutter (Dart) on a layered architecture (domain, data, presentation), Riverpod state management, and local SQLite storage. Users log purchases with receipt photo attachments, monitor remaining warranty time, and get notified before a warranty expires."
+    },
+    keyFeatures: {
+      id: [
+        "Pencatatan pembelian dengan kategori, lampiran foto/berkas struk, dan perhitungan masa garansi otomatis",
+        "Dashboard ringkasan garansi, daftar garansi yang segera habis, dan grafik analitik pengeluaran",
+        "Notifikasi lokal pengingat sebelum garansi berakhir",
+        "Kunci aplikasi dengan PIN dan autentikasi biometrik, serta backup dan restore data",
+        "Dukungan dua bahasa (Indonesia dan Inggris)"
+      ],
+      en: [
+        "Purchase logging with categories, photo/file receipt attachments, and automatic warranty-period calculation",
+        "Dashboard summary, expiring-soon carousel, and spending analytics charts",
+        "Local notifications reminding users before a warranty ends",
+        "PIN and biometric app lock, plus data backup and restore",
+        "Bilingual interface (Indonesian and English)"
+      ]
+    },
+    github: null,
+    demo: null,
+    image: "assets/img/portfolio/portfolio-10.webp"
+  },
+  {
+    id: "hoppy-jumpers",
+    title: "Hoppy Jumpers — Arcade Platformer Game",
+    category: "desktop",
+    categoryLabel: { id: "Game Desktop", en: "Desktop Game" },
+    context: "campus",
+    contextLabel: { id: "Proyek UAS Pemrograman", en: "Programming Final Project" },
+    award: null,
+    status: null,
+    tech: ["Python", "Pygame", "OOP", "Parallax Scrolling", "Particle System"],
+    tags: ["Desktop & CLI", "Python", "Pygame", "Game Dev", "OOP", "Platformer"],
+    summary: {
+      id: "Game platformer arcade 2D widescreen berbasis Python Pygame dengan 3 level, power-up, dan beragam musuh.",
+      en: "Widescreen 2D arcade platformer built with Python Pygame featuring 3 levels, power-ups, and a varied enemy roster."
+    },
+    description: {
+      id: "Hoppy Jumpers adalah game platformer arcade horizontal 1280x720 yang dibangun dengan Python dan Pygame menggunakan aset Kenney Jumper Pack. Kodenya disusun secara OOP ke dalam modul core (game, level manager, particles, score manager) dan entities (player, enemy, item, platform), lengkap dengan dokumentasi class diagram dan laporan UAS.",
+      en: "Hoppy Jumpers is a 1280x720 horizontal arcade platformer built with Python and Pygame using the Kenney Jumper Pack assets. The code is organised object-orientedly into core modules (game, level manager, particles, score manager) and entities (player, enemy, item, platform), documented with a class diagram and a final-project report."
+    },
+    keyFeatures: {
+      id: [
+        "3 level bertema (Grassland, Desert Dunes, Snow & Sky Peak) dengan menu pilih level",
+        "Kamera pelacak 2D dan latar parallax 4 lapis",
+        "Power-up: sayap double-jump, roket jetpack, perisai gelembung, wortel emas, dan nyawa ekstra",
+        "Beragam musuh dengan perilaku berbeda dan sistem partikel untuk ledakan, api, dan asap",
+        "Arsitektur OOP modular dengan dokumentasi class diagram"
+      ],
+      en: [
+        "3 themed levels (Grassland, Desert Dunes, Snow & Sky Peak) with a stage select menu",
+        "2D tracking camera and 4-layer parallax backgrounds",
+        "Power-ups: double-jump wings, jetpack rocket, bubble shield, golden carrot, and extra lives",
+        "Varied enemy types with distinct behaviors and a particle system for explosions, flames, and smoke",
+        "Modular OOP architecture documented with a class diagram"
+      ]
+    },
+    github: null,
+    demo: null,
+    image: "assets/img/portfolio/hoppy-jumpers.webp"
   }
 ];
 

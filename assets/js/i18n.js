@@ -33,11 +33,11 @@ const I18N_DICTIONARY = {
     "featured.tag": "Proyek Unggulan",
     "featured.title": "Karya Pilihan & Hasil Rekayasa",
     "featured.subtitle": "Inovasi nyata dari kompetisi internasional, magang industri, hingga integrasi hardware IoT.",
-    "featured.view_all": "Lihat Semua 19 Proyek",
+    "featured.view_all": "Lihat Semua 21 Proyek",
     "featured.card_details": "Detail Proyek",
     "featured.github": "Kode Sumber",
     "featured.live_demo": "Kunjungi Demo",
-    "featured.banner_title": "Katalog Lengkap 19 Proyek",
+    "featured.banner_title": "Katalog Lengkap 21 Proyek",
     "featured.banner_desc": "Aplikasi POS, sistem reservasi salon, game mobile Godot, tool CLI DAG, hingga implementasi struktur data.",
     "featured.banner_btn": "Buka Katalog Proyek Interaktif",
 
@@ -79,7 +79,7 @@ const I18N_DICTIONARY = {
 
     // Projects Page
     "projects.header_tag": "Katalog Lengkap",
-    "projects.header_title": "19 Proyek & Lab Eksplorasi",
+    "projects.header_title": "21 Proyek & Lab Eksplorasi",
     "projects.header_subtitle": "Arsip lengkap karya perangkat lunak: aplikasi web, aplikasi mobile, sistem desktop, tool CLI, dan inovasi IoT.",
     "projects.search_placeholder": "Cari proyek berdasarkan nama, teknologi (Laravel, Flutter, Python...), atau fitur...",
     "projects.filter_all": "Semua Kategori",
@@ -153,11 +153,11 @@ const I18N_DICTIONARY = {
     "featured.tag": "Featured Works",
     "featured.title": "Highlighted Engineering Projects",
     "featured.subtitle": "Impactful systems spanning international web competitions, industry internships, and IoT telemetry.",
-    "featured.view_all": "View All 19 Projects",
+    "featured.view_all": "View All 21 Projects",
     "featured.card_details": "Project Details",
     "featured.github": "Source Code",
     "featured.live_demo": "Live Demo",
-    "featured.banner_title": "Complete 19 Projects Archive",
+    "featured.banner_title": "Complete 21 Projects Archive",
     "featured.banner_desc": "POS applications, salon reservation systems, Godot mobile games, DAG CLI utilities, and algorithm visualizers.",
     "featured.banner_btn": "Open Interactive Project Catalog",
 
@@ -199,7 +199,7 @@ const I18N_DICTIONARY = {
 
     // Projects Page
     "projects.header_tag": "Complete Archive",
-    "projects.header_title": "19 Projects & Engineering Lab",
+    "projects.header_title": "21 Projects & Engineering Lab",
     "projects.header_subtitle": "Curated collection of software works: responsive web apps, mobile apps, desktop systems, CLI utilities, and IoT solutions.",
     "projects.search_placeholder": "Search projects by name, tech stack (Laravel, Flutter, Python...), or features...",
     "projects.filter_all": "All Categories",
@@ -267,6 +267,8 @@ const i18n = {
   },
 
   applyTranslations() {
+    // Keep the <html lang> attribute in sync with the visible language
+    document.documentElement.lang = this.currentLang;
     document.documentElement.lang = this.currentLang;
 
     // Translate all standard text elements

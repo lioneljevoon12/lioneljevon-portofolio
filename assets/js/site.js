@@ -150,6 +150,102 @@ function initCountUp() {
   counterElements.forEach(el => observer.observe(el));
 }
 
+// ================= HERO CAROUSEL (AUTO-SLIDE) =================
+function initHeroCarousel() {
+  const root = document.getElementById('hero-carousel');
+  if (!root) return;
+
+  const slides = Array.from(root.querySelectorAll('.hero-slide'));
+  const dots = Array.from(root.querySelectorAll('[data-carousel-dot]'));
+  const prevBtn = root.querySelector('[data-carousel-prev]');
+  const nextBtn = root.querySelector('[data-carousel-next]');
+  const toggleBtn = root.querySelector('[data-carousel-toggle]');
+  const iconPause = root.querySelector('[data-carousel-icon-pause]');
+  const iconPlay = root.querySelector('[data-carousel-icon-play]');
+  if (slides.length < 2) return;
+
+  const INTERVAL = 6000; // ms per slide
+  let current = 0;
+  let timer = null;
+  let userPaused = false;   // paused through the play/pause button
+  let hoverPaused = false;  // paused while hovering / focusing
+
+  function show(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const active = i === current;
+      slide.classList.toggle('is-active', active);
+      slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+    });
+    dots.forEach((dot, i) => {
+      const active = i === current;
+      dot.classList.toggle('w-6', active);
+      dot.classList.toggle('w-2', !active);
+      dot.classList.toggle('bg-blue-600', active);
+      dot.classList.toggle('dark:bg-amber-400', active);
+      dot.classList.toggle('bg-slate-300', !active);
+      dot.classList.toggle('dark:bg-white/20', !active);
+      if (active) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+  }
+
+  function stop() {
+    if (timer) { clearInterval(timer); timer = null; }
+  }
+
+  function start() {
+    stop();
+    if (userPaused || hoverPaused || document.hidden) return;
+    timer = setInterval(() => show(current + 1), INTERVAL);
+  }
+
+  function go(index) {
+    show(index);
+    start(); // restart the countdown after a manual change
+  }
+
+  prevBtn && prevBtn.addEventListener('click', () => go(current - 1));
+  nextBtn && nextBtn.addEventListener('click', () => go(current + 1));
+  dots.forEach(dot => dot.addEventListener('click', () => go(parseInt(dot.dataset.carouselDot, 10))));
+
+  toggleBtn && toggleBtn.addEventListener('click', () => {
+    userPaused = !userPaused;
+    toggleBtn.setAttribute('aria-label', userPaused ? 'Play slideshow' : 'Pause slideshow');
+    iconPause && iconPause.classList.toggle('hidden', userPaused);
+    iconPlay && iconPlay.classList.toggle('hidden', !userPaused);
+    start();
+  });
+
+  // Pause while the visitor is interacting with the carousel
+  root.addEventListener('mouseenter', () => { hoverPaused = true; stop(); });
+  root.addEventListener('mouseleave', () => { hoverPaused = false; start(); });
+  root.addEventListener('focusin', () => { hoverPaused = true; stop(); });
+  root.addEventListener('focusout', () => { hoverPaused = false; start(); });
+
+  // Pause when the browser tab is not visible
+  document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
+
+  // Keyboard arrows while focus is inside the carousel
+  root.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') go(current - 1);
+    else if (e.key === 'ArrowRight') go(current + 1);
+  });
+
+  // Touch swipe
+  let touchStartX = null;
+  root.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', (e) => {
+    if (touchStartX === null) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    touchStartX = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? current + 1 : current - 1);
+  }, { passive: true });
+
+  show(0);
+  start();
+}
+
 // ================= DOM READY INIT =================
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Initialize Lucide Icons
@@ -165,6 +261,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 4. Initialize Count-Up Animation
   initCountUp();
+
+  // 4b. Initialize Hero Carousel (index page only)
+  initHeroCarousel();
 
   // 5. Sticky & Glassmorphism Header
   const header = document.getElementById("site-header");

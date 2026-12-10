@@ -3,8 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lionel Jevon — Mobile Developer & Concept Innovator</title>
-  <meta name="description" content="Portfolio of Lionel Jevon Chrismana Putra — D4 Manajemen Informatika UNESA. Mobile Developer, Concept Innovator, Project Leader.">
+  <title>Lionel Jevon — Software Developer | Mobile, Web & Backend</title>
+  <meta name="description" content="Portofolio Lionel Jevon, mahasiswa D4 Manajemen Informatika UNESA. Software developer mobile (Flutter), web &amp; backend (Laravel, Next.js) dengan 21 proyek.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://lioneljevon-portofolio.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lionel Jevon — Portofolio">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Lionel Jevon — Software Developer | Mobile, Web &amp; Backend">
+  <meta property="og:description" content="Portofolio Lionel Jevon, mahasiswa D4 Manajemen Informatika UNESA. Software developer mobile (Flutter), web &amp; backend (Laravel, Next.js) dengan 21 proyek.">
+  <meta property="og:url" content="https://lioneljevon-portofolio.vercel.app/">
+  <meta property="og:image" content="https://lioneljevon-portofolio.vercel.app/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Lionel Jevon Chrismana Putra — Software Developer (Mobile, Web &amp; Backend)">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lionel Jevon — Software Developer | Mobile, Web &amp; Backend">
+  <meta name="twitter:description" content="Portofolio Lionel Jevon, mahasiswa D4 Manajemen Informatika UNESA. Software developer mobile (Flutter), web &amp; backend (Laravel, Next.js) dengan 21 proyek.">
+  <meta name="twitter:image" content="https://lioneljevon-portofolio.vercel.app/assets/img/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Lionel Jevon Chrismana Putra — Software Developer (Mobile, Web &amp; Backend)">
   <meta name="keywords" content="Lionel Jevon, Lionel Jevon Chrismana Putra, Software Developer, Mobile Developer, Flutter, Laravel, UNESA, GDGoC">
 
   <!-- Favicon -->
@@ -16,6 +37,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS (CDN) -->
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -40,7 +63,7 @@
   </script>
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+  <script src="https://unpkg.com/lucide@1.89.0/dist/umd/lucide.js" defer></script>
 
   <style>
     body { font-family: 'Inter', sans-serif; }
@@ -56,9 +79,63 @@
       50% { transform: translateY(-8px); }
     }
     .float-slow { animation: floatSlow 5s ease-in-out infinite; }
+    .hero-slide { opacity: 0; visibility: hidden; transition: opacity .7s ease, visibility .7s; }
+    .hero-slide.is-active { opacity: 1; visibility: visible; }
+    @media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } }
     .cursor-blink { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://lioneljevon-portofolio.vercel.app/#website",
+      "url": "https://lioneljevon-portofolio.vercel.app/",
+      "name": "Lionel Jevon — Portofolio",
+      "inLanguage": "id",
+      "description": "Portofolio software developer: proyek, pengalaman, dan sertifikasi.",
+      "author": {
+        "@id": "https://lioneljevon-portofolio.vercel.app/#person"
+      },
+      "publisher": {
+        "@id": "https://lioneljevon-portofolio.vercel.app/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lioneljevon-portofolio.vercel.app/#person",
+      "name": "Lionel Jevon Chrismana Putra",
+      "alternateName": "Lionel Jevon",
+      "url": "https://lioneljevon-portofolio.vercel.app/",
+      "image": "https://lioneljevon-portofolio.vercel.app/assets/img/profile/photo-for-web.webp",
+      "jobTitle": "Mobile Developer",
+      "description": "Mahasiswa D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA) yang mengembangkan aplikasi mobile, web, dan backend.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universitas Negeri Surabaya"
+      },
+      "knowsAbout": [
+        "Flutter",
+        "Laravel",
+        "Next.js",
+        "Python",
+        "Mobile Development",
+        "Web Development",
+        "Backend Development"
+      ],
+      "sameAs": [
+        "https://github.com/lioneljevoon12",
+        "https://www.linkedin.com/in/lionel-jevon-cp/",
+        "https://instagram.com/lionel.j1212"
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 
 <body class="bg-slate-50 text-slate-800 dark:bg-navy-900 dark:text-slate-100 antialiased selection:bg-amber-400 selection:text-navy transition-colors duration-200">
@@ -71,7 +148,7 @@
         <!-- Brand -->
         <a href="index.html" class="flex items-center gap-3 shrink-0 group">
           <div class="relative w-9 h-9 rounded-full overflow-hidden ring-2 ring-blue-500/50 group-hover:ring-amber-400 transition-all">
-            <img src="photos/foto-asik.jpeg" alt="Lionel Jevon" class="w-full h-full object-cover" onerror="this.src='photos/foto.jpeg'">
+            <img src="assets/img/profile/avatar.webp" alt="Foto profil Lionel Jevon" width="96" height="96" decoding="async" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='photos/foto.jpeg'">
           </div>
           <div class="flex flex-col">
             <span class="font-display font-bold text-sm tracking-wide text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-amber-400 transition-colors">Lionel Jevon</span>
@@ -126,7 +203,7 @@
           <span>Beranda</span> <i data-lucide="chevron-right" class="w-4 h-4"></i>
         </a>
         <a href="projects.html" class="px-4 py-2.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/5 flex items-center justify-between" data-i18n="nav.projects">
-          <span>Proyek (19)</span> <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          <span>Proyek (21)</span> <i data-lucide="chevron-right" class="w-4 h-4"></i>
         </a>
         <a href="experience.html" class="px-4 py-2.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-white/5 flex items-center justify-between" data-i18n="nav.experience">
           <span>Pengalaman & Organisasi</span> <i data-lucide="chevron-right" class="w-4 h-4"></i>
@@ -140,6 +217,8 @@
       </div>
     </div>
   </header>
+
+  <main id="main-content">
 
   <!-- ================= HERO ================= -->
   <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-white dark:bg-navy transition-colors">
@@ -202,7 +281,7 @@
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl lg:text-3xl text-slate-900 dark:text-white">
-                <span data-count-target="19">0</span>+
+                <span data-count-target="21">0</span>+
               </div>
               <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="hero.stat_projects">Total Proyek</p>
             </div>
@@ -221,9 +300,13 @@
           </div>
         </div>
 
-        <!-- Right Column: Interactive Code Card -->
-        <div class="relative float-slow">
-          <div class="relative rounded-2xl bg-slate-900 dark:bg-navy-800 border border-slate-800 dark:border-white/10 shadow-2xl overflow-hidden p-6 text-slate-200">
+        <!-- Right Column: Auto-Sliding Hero Carousel (Code Card + Photo) -->
+        <div id="hero-carousel" class="relative float-slow" role="group" aria-roledescription="carousel" aria-label="Profil Lionel Jevon">
+          <div class="grid">
+
+          <!-- Slide 1: Interactive Code Card -->
+          <div class="hero-slide is-active col-start-1 row-start-1" role="group" aria-roledescription="slide" aria-label="1 / 2">
+          <div class="relative h-full rounded-2xl bg-slate-900 dark:bg-navy-800 border border-slate-800 dark:border-white/10 shadow-2xl overflow-hidden p-6 text-slate-200">
             
             <!-- Terminal Header -->
             <div class="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
@@ -263,6 +346,42 @@
             </div>
 
           </div>
+          </div>
+
+          <!-- Slide 2: Profile Photo -->
+          <div class="hero-slide col-start-1 row-start-1" role="group" aria-roledescription="slide" aria-label="2 / 2" aria-hidden="true">
+            <div class="relative h-full min-h-[380px] rounded-2xl bg-slate-900 dark:bg-navy-800 border border-slate-800 dark:border-white/10 shadow-2xl overflow-hidden">
+              <div class="absolute inset-0 grain opacity-40 pointer-events-none"></div>
+              <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-blue-500/30 rounded-full blur-3xl pointer-events-none"></div>
+              <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-amber-400/15 rounded-full blur-3xl pointer-events-none"></div>
+              <span class="absolute top-4 right-4 z-10 text-[11px] mono text-blue-400 bg-blue-500/10 px-2 py-0.5 rounded">UNESA Vokasi</span>
+              <img src="assets/img/profile/photo-for-web.webp" alt="Foto Lionel Jevon Chrismana Putra mengenakan seragam Vokasi UNESA" width="600" height="950" loading="lazy" decoding="async" class="absolute bottom-0 left-1/2 -translate-x-1/2 h-[94%] w-auto max-w-full object-contain object-bottom">
+              <div class="absolute inset-x-0 bottom-0 z-10 px-6 pt-16 pb-5 bg-gradient-to-t from-slate-900 via-slate-900/70 to-transparent dark:from-navy-800 dark:via-navy-800/70">
+                <p class="font-display font-bold text-lg text-white leading-tight">Lionel Jevon Chrismana Putra</p>
+                <p class="mono text-xs text-slate-300 mt-0.5">D4 Manajemen Informatika UNESA</p>
+              </div>
+            </div>
+          </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="mt-4 flex items-center justify-center gap-3">
+            <button type="button" data-carousel-prev class="w-8 h-8 rounded-full grid place-items-center bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-amber-400 transition-colors" aria-label="Previous slide">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <div class="flex items-center gap-2" role="group" aria-label="Slide">
+              <button type="button" data-carousel-dot="0" class="hero-dot h-2 rounded-full bg-blue-600 dark:bg-amber-400 w-6 transition-all" aria-label="Slide 1" aria-current="true"></button>
+              <button type="button" data-carousel-dot="1" class="hero-dot h-2 rounded-full bg-slate-300 dark:bg-white/20 w-2 transition-all" aria-label="Slide 2"></button>
+            </div>
+            <button type="button" data-carousel-next class="w-8 h-8 rounded-full grid place-items-center bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-amber-400 transition-colors" aria-label="Next slide">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+            <button type="button" data-carousel-toggle class="w-8 h-8 rounded-full grid place-items-center bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-amber-400 transition-colors" aria-label="Pause slideshow">
+              <i data-lucide="pause" class="w-3.5 h-3.5" data-carousel-icon-pause></i>
+              <i data-lucide="play" class="w-3.5 h-3.5 hidden" data-carousel-icon-play></i>
+            </button>
+          </div>
         </div>
 
       </div>
@@ -284,7 +403,7 @@
           </p>
         </div>
         <a href="projects.html" class="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:underline font-semibold text-sm group">
-          <span data-i18n="featured.view_all">Lihat Semua 19 Proyek</span>
+          <span data-i18n="featured.view_all">Lihat Semua 21 Proyek</span>
           <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
         </a>
       </div>
@@ -295,7 +414,7 @@
         <!-- Project 1: BaktiNusantara -->
         <div class="group rounded-2xl bg-white dark:bg-navy-800 border border-slate-200 dark:border-white/10 hover:border-blue-500/50 transition-all hover:-translate-y-1 overflow-hidden flex flex-col shadow-sm dark:shadow-xl">
           <div class="aspect-video relative overflow-hidden bg-slate-900">
-            <img src="assets/img/portfolio/portfolio-11.webp" alt="BaktiNusantara" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <img src="assets/img/portfolio/portfolio-11.webp" width="1024" height="683" loading="lazy" decoding="async" alt="BaktiNusantara" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
             <div class="absolute top-3 left-3 bg-amber-400 text-navy font-bold text-[11px] px-2.5 py-1 rounded-full flex items-center gap-1 shadow">
               <i data-lucide="trophy" class="w-3 h-3"></i> Finalis Gayatama 5 Internasional
@@ -333,7 +452,7 @@
         <!-- Project 2: Goodang -->
         <div class="group rounded-2xl bg-white dark:bg-navy-800 border border-slate-200 dark:border-white/10 hover:border-blue-500/50 transition-all hover:-translate-y-1 overflow-hidden flex flex-col shadow-sm dark:shadow-xl">
           <div class="aspect-video relative overflow-hidden bg-slate-900">
-            <img src="assets/img/portfolio/portfolio-4.webp" alt="Goodang" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <img src="assets/img/portfolio/portfolio-4.webp" width="1024" height="683" loading="lazy" decoding="async" alt="Goodang" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
             <div class="absolute top-3 left-3 bg-blue-600 text-white font-bold text-[11px] px-2.5 py-1 rounded-full flex items-center gap-1 shadow">
               <i data-lucide="briefcase" class="w-3 h-3"></i> Software Engineer Intern
@@ -371,7 +490,7 @@
         <!-- Project 3: PureDrop -->
         <div class="group rounded-2xl bg-white dark:bg-navy-800 border border-slate-200 dark:border-white/10 hover:border-blue-500/50 transition-all hover:-translate-y-1 overflow-hidden flex flex-col shadow-sm dark:shadow-xl">
           <div class="aspect-video relative overflow-hidden bg-slate-900">
-            <img src="assets/img/portfolio/portfolio-8.webp" alt="PureDrop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <img src="assets/img/portfolio/portfolio-8.webp" width="1024" height="683" loading="lazy" decoding="async" alt="PureDrop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
             <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent"></div>
             <div class="absolute top-3 left-3 bg-emerald-600 text-white font-bold text-[11px] px-2.5 py-1 rounded-full flex items-center gap-1 shadow">
               <i data-lucide="wifi" class="w-3 h-3"></i> IoT & Mobile Ecosystem
@@ -407,10 +526,10 @@
 
       </div>
 
-      <!-- Banner to explore all 19 projects -->
+      <!-- Banner to explore all 21 projects -->
       <div class="mt-12 p-8 rounded-2xl bg-gradient-to-r from-blue-600/10 via-slate-100 to-slate-100 dark:from-blue-900/40 dark:via-navy-800 dark:to-navy-800 border border-blue-500/20 flex flex-col sm:flex-row items-center justify-between gap-6 transition-colors">
         <div>
-          <h4 class="font-display font-bold text-xl text-slate-900 dark:text-white" data-i18n="featured.banner_title">Katalog Lengkap 19 Proyek</h4>
+          <h4 class="font-display font-bold text-xl text-slate-900 dark:text-white" data-i18n="featured.banner_title">Katalog Lengkap 21 Proyek</h4>
           <p class="text-slate-600 dark:text-slate-300 text-sm mt-1" data-i18n="featured.banner_desc">Aplikasi POS, sistem reservasi salon, game mobile Godot, tool CLI DAG, hingga implementasi struktur data.</p>
         </div>
         <a href="projects.html" class="shrink-0 inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-navy font-bold text-sm px-6 py-3 rounded-full transition-colors shadow-lg">
@@ -496,7 +615,6 @@
             <span class="px-2.5 py-1 rounded-md bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200">Postman</span>
             <span class="px-2.5 py-1 rounded-md bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200">Figma</span>
             <span class="px-2.5 py-1 rounded-md bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200">Docker Basics</span>
-            <span class="px-2.5 py-1 rounded-md bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-200">Linux / Bash</span>
           </div>
         </div>
 
@@ -524,7 +642,7 @@
                 <i data-lucide="briefcase" class="w-4 h-4"></i>
               </div>
               <div>
-                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Software Engineer Intern — CV Hexa Integra Mandiri</h4>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">Software Engineer Intern — CV Hexa Integra Mandiri</h3>
                 <p class="text-xs text-slate-500 dark:text-slate-400">Pengembangan sistem pergudangan Goodang dengan Vue.js, Laravel, Flutter, dan modul chatbot Python.</p>
               </div>
             </div>
@@ -534,7 +652,7 @@
                 <i data-lucide="sparkles" class="w-4 h-4"></i>
               </div>
               <div>
-                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Core Team Concept Innovation — GDGoC UNESA 2026</h4>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">Core Team Concept Innovation — GDGoC UNESA 2026</h3>
                 <p class="text-xs text-slate-500 dark:text-slate-400">Google Developer Group on Campus • Berperan dalam perancangan ide dan inisiatif program komunitas pengembang.</p>
               </div>
             </div>
@@ -544,7 +662,7 @@
                 <i data-lucide="users" class="w-4 h-4"></i>
               </div>
               <div>
-                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Staf Risnovtek & Kepanitiaan Kampus — BEM Vokasi UNESA</h4>
+                <h3 class="font-bold text-slate-900 dark:text-white text-sm">Staf Risnovtek & Kepanitiaan Kampus — BEM Vokasi UNESA</h3>
                 <p class="text-xs text-slate-500 dark:text-slate-400">Dukungan riset inovasi fakultas serta koordinasi pelaksanaan kegiatan kepanitiaan dan workshop vokasi.</p>
               </div>
             </div>
@@ -622,7 +740,7 @@
               <i data-lucide="map-pin" class="w-5 h-5"></i>
             </div>
             <div>
-              <h4 class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-0.5" data-i18n="contact.location">Lokasi</h4>
+              <h3 class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-0.5" data-i18n="contact.location">Lokasi</h3>
               <p class="text-sm font-medium text-slate-900 dark:text-white" data-i18n="contact.location_val">Surabaya & Sidoarjo, Jawa Timur, Indonesia</p>
             </div>
           </div>
@@ -632,7 +750,7 @@
               <i data-lucide="mail" class="w-5 h-5"></i>
             </div>
             <div>
-              <h4 class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-0.5" data-i18n="contact.email">Email</h4>
+              <h3 class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-0.5" data-i18n="contact.email">Email</h3>
               <a href="mailto:lioneljevon1212@gmail.com" class="text-sm font-medium text-slate-900 dark:text-white hover:text-blue-600 dark:hover:text-amber-400 transition-colors">lioneljevon1212@gmail.com</a>
             </div>
           </div>
@@ -642,7 +760,7 @@
               <i data-lucide="phone" class="w-5 h-5"></i>
             </div>
             <div>
-              <h4 class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-0.5" data-i18n="contact.whatsapp">WhatsApp</h4>
+              <h3 class="text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-0.5" data-i18n="contact.whatsapp">WhatsApp</h3>
               <a href="https://wa.me/6289514590179" target="_blank" class="text-sm font-medium text-emerald-600 dark:text-emerald-400 hover:underline transition-colors">+62 895-1459-0179</a>
             </div>
           </div>
@@ -708,6 +826,8 @@
 
 
   <!-- ================= FOOTER ================= -->
+  </main>
+
   <footer class="bg-slate-100 dark:bg-navy-900 border-t border-slate-200 dark:border-white/10 py-10 text-slate-500 dark:text-slate-400 text-sm transition-colors">
     <div class="max-w-6xl mx-auto px-5 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-2">
