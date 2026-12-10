@@ -92,6 +92,10 @@ const I18N_DICTIONARY = {
     "projects.empty": "Tidak ada proyek yang cocok dengan filter pencarian.",
     "projects.empty_sub": "Coba gunakan kata kunci teknologi lain (misal: 'Flutter', 'Laravel', 'Python') atau reset filter.",
     "projects.empty_reset": "Reset Filter",
+    "projects.page_nav": "Navigasi halaman proyek",
+    "projects.page_prev": "Halaman sebelumnya",
+    "projects.page_next": "Halaman berikutnya",
+    "projects.page_label": "Halaman",
 
     // Modal Details
     "modal.key_features": "Fitur Utama & Implementasi Teknis",
@@ -212,6 +216,10 @@ const I18N_DICTIONARY = {
     "projects.empty": "No projects match your active filter or search query.",
     "projects.empty_sub": "Try using another technology keyword (e.g., 'Flutter', 'Laravel', 'Python') or reset filters.",
     "projects.empty_reset": "Reset Filters",
+    "projects.page_nav": "Project pages navigation",
+    "projects.page_prev": "Previous page",
+    "projects.page_next": "Next page",
+    "projects.page_label": "Page",
 
     // Modal Details
     "modal.key_features": "Key Features & Engineering Highlights",

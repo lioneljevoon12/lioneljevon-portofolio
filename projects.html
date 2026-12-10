@@ -164,10 +164,10 @@
         "position": 4,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Structify — Algorithm & Data Structure Platform",
-          "description": "Platform web terstruktur untuk memvisualisasikan dan mempelajari algoritma dan struktur data.",
+          "name": "Structify — Interactive CS Learning Platform",
+          "description": "Platform belajar interaktif untuk struktur data, algoritma, matematika diskrit, dan OOP, lengkap dengan kuis, pelacakan progres, dan forum diskusi.",
           "applicationCategory": "WebApplication",
-          "keywords": "Laravel (PHP), Blade, Vite, JavaScript, MySQL, Data Structures",
+          "keywords": "Laravel 10 (PHP), Laravel Sanctum, MySQL, REST API, Google OAuth, React.js, Flutter (Dart)",
           "url": "https://lioneljevon-portofolio.vercel.app/projects.html#structify",
           "author": {
             "@id": "https://lioneljevon-portofolio.vercel.app/#person"
@@ -345,7 +345,7 @@
         "item": {
           "@type": "SoftwareApplication",
           "name": "PING! — Cozy Network Simulation & Logic Puzzle Game",
-          "description": "Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan standar kurikulum IT.",
+          "description": "Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan.",
           "applicationCategory": "MobileApplication",
           "keywords": "Godot Engine 4, GDScript, Android APK, AudioStreamGenerator, Computer Networking",
           "url": "https://lioneljevon-portofolio.vercel.app/projects.html#ping-game",
@@ -525,7 +525,7 @@
         <li><strong>BaktiNusantara — KKN Matching Platform</strong> — Platform pencocokan KKN cerdas berbasis algoritma Haversine dan AI untuk optimasi penempatan mahasiswa. (Next.js, TypeScript, Laravel (PHP), Python, Haversine Algorithm, Tailwind CSS, MySQL)</li>
         <li><strong>Goodang — AI Warehouse Management System</strong> — Sistem manajemen pergudangan terpadu dengan integrasi AI Chatbot untuk asisten inventaris dan POS. (Laravel (PHP), Vue.js, Flutter (Dart), Python, MySQL, REST API)</li>
         <li><strong>PureDrop — IoT Smart Water Dispenser</strong> — Ekosistem smart water dispenser dengan aplikasi mobile Flutter dan telemetri IoT ESP32 secara real-time. (Flutter (Dart), ESP32 (C++), Firebase, REST API, Cloud Telemetry)</li>
-        <li><strong>Structify — Algorithm &amp; Data Structure Platform</strong> — Platform web terstruktur untuk memvisualisasikan dan mempelajari algoritma dan struktur data. (Laravel (PHP), Blade, Vite, JavaScript, MySQL, Data Structures)</li>
+        <li><strong>Structify — Interactive CS Learning Platform</strong> — Platform belajar interaktif untuk struktur data, algoritma, matematika diskrit, dan OOP, lengkap dengan kuis, pelacakan progres, dan forum diskusi. (Laravel 10 (PHP), Laravel Sanctum, MySQL, REST API, Google OAuth, React.js, Flutter (Dart))</li>
         <li><strong>DepSolve CLI — Dependency Resolution Engine</strong> — Tool baris perintah berbasis Python untuk menganalisis dan mendeteksi dependensi siklik menggunakan DAG. (Python, CLI, Directed Acyclic Graph (DAG), Topological Sort)</li>
         <li><strong>APIPICOFFEE — POS &amp; Coffeeshop Management</strong> — Sistem kasir dan manajemen operasional kedai kopi dengan pemantauan stok bahan baku dan laporan omzet. (Laravel (PHP), Blade, JavaScript, MySQL, Tailwind CSS)</li>
         <li><strong>D'Salon — Salon Booking &amp; Management App</strong> — Sistem reservasi jadwal salon dengan klien mobile native Android dan backend Laravel REST API. (Android (Java/Kotlin), Laravel (PHP), REST API, MySQL)</li>
@@ -537,7 +537,7 @@
         <li><strong>INSERTCOIN — Arcade Web Game Hub</strong> — Portal kurasi game retro arcade berbasis browser dengan sound effect 8-bit dan papan leaderboard. (JavaScript (Vanilla), HTML5 Canvas, CSS3, Web Audio)</li>
         <li><strong>WeatherAPIPI — Live Weather Forecast</strong> — Aplikasi prakiraan cuaca real-time dengan klien mobile Flutter dan backend Laravel. (Flutter (Dart), Laravel (PHP Backend), OpenWeather API, REST API)</li>
         <li><strong>IKnowNotes — Native Android Note App</strong> — Aplikasi catatan native Android berbasis Kotlin dengan backend REST API Python Django. (Android (Kotlin), Python (Django Backend), SQLite, REST API)</li>
-        <li><strong>PING! — Cozy Network Simulation &amp; Logic Puzzle Game</strong> — Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan standar kurikulum IT. (Godot Engine 4, GDScript, Android APK, AudioStreamGenerator, Computer Networking)</li>
+        <li><strong>PING! — Cozy Network Simulation &amp; Logic Puzzle Game</strong> — Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan. (Godot Engine 4, GDScript, Android APK, AudioStreamGenerator, Computer Networking)</li>
         <li><strong>IMStructified — Data Structures in Python</strong> — Implementasi fundamental struktur data klasik dengan pengujian efisiensi memori dan waktu di Python. (Python, Data Structures, OOP, Algorithm Benchmarks)</li>
         <li><strong>Apotekers — Pharmacy Management System</strong> — Software desktop kasir dan inventaris apotek terpadu dengan peringatan kedaluwarsa obat otomatis. (C#, .NET (Windows Forms), SQL Server, Crystal Reports)</li>
         <li><strong>Spaces War — Retro Arcade Space Shooter</strong> — Game tembak-menembak antariksa retro berbasis Python Pygame dengan gelombang musuh adaptif. (Python, Pygame, OOP, Game Loop)</li>
@@ -605,7 +605,7 @@
             <span data-i18n="projects.counter_showing">Menampilkan</span> 
             <span id="filtered-count" class="font-bold text-amber-600 dark:text-amber-400">21</span> 
             <span data-i18n="projects.counter_of">dari</span> 
-            <span class="text-slate-800 dark:text-white font-semibold">21</span> 
+            <span id="total-count" class="text-slate-800 dark:text-white font-semibold">21</span>
             <span data-i18n="projects.counter_projects">proyek</span>
           </div>
 
@@ -617,6 +617,9 @@
       <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Rendered dynamically by JavaScript -->
       </div>
+
+      <!-- Pagination -->
+      <nav id="projects-pagination" class="hidden mt-12 flex items-center justify-center gap-2 flex-wrap" aria-label="Navigasi halaman proyek"></nav>
 
       <!-- Empty State Indicator -->
       <div id="empty-state" class="hidden text-center py-20 bg-white dark:bg-navy-800 rounded-3xl border border-slate-200 dark:border-white/10 p-8 shadow-sm">
@@ -751,7 +754,14 @@
     let searchQuery = '';
     let currentOpenProjectId = null;
 
+    // Pagination: change this number to show more / fewer projects per page
+    const PROJECTS_PER_PAGE = 6;
+    let currentPage = 1;
+    let lastFilterKey = '';
+
     const projectsGrid = document.getElementById('projects-grid');
+    const paginationNav = document.getElementById('projects-pagination');
+    const totalCount = document.getElementById('total-count');
     const emptyState = document.getElementById('empty-state');
     const filteredCount = document.getElementById('filtered-count');
     const searchInput = document.getElementById('search-input');
@@ -794,17 +804,33 @@
         return matchCat && (inTitle || inTech || inTags || inSummary);
       });
 
-      filteredCount.textContent = filtered.length;
+      // A new filter / search always starts again from page 1
+      const filterKey = activeCategory + '|' + searchQuery;
+      if (filterKey !== lastFilterKey) {
+        currentPage = 1;
+        lastFilterKey = filterKey;
+      }
+
+      const totalPages = Math.max(1, Math.ceil(filtered.length / PROJECTS_PER_PAGE));
+      currentPage = Math.min(Math.max(currentPage, 1), totalPages);
+      const pageStart = (currentPage - 1) * PROJECTS_PER_PAGE;
+      const pageItems = filtered.slice(pageStart, pageStart + PROJECTS_PER_PAGE);
+
+      totalCount.textContent = filtered.length;
+      filteredCount.textContent = filtered.length === 0
+        ? '0'
+        : (pageItems.length === 1 ? `${pageStart + 1}` : `${pageStart + 1}–${pageStart + pageItems.length}`);
 
       if (filtered.length === 0) {
         projectsGrid.innerHTML = '';
+        renderPagination(0);
         emptyState.classList.remove('hidden');
         return;
       }
 
       emptyState.classList.add('hidden');
-      
-      projectsGrid.innerHTML = filtered.map((project, idx) => {
+
+      projectsGrid.innerHTML = pageItems.map((project, idx) => {
         const summaryText = project.summary[currentLang] || project.summary.id;
         const categoryLabel = project.categoryLabel[currentLang] || project.categoryLabel.id;
         const awardBadgeHtml = project.award 
@@ -854,10 +880,59 @@
         `;
       }).join('');
 
+      renderPagination(totalPages);
+
       if (window.lucide) {
         window.lucide.createIcons();
       }
     }
+
+    function renderPagination(totalPages) {
+      if (totalPages <= 1) {
+        paginationNav.classList.add('hidden');
+        paginationNav.innerHTML = '';
+        return;
+      }
+      paginationNav.classList.remove('hidden');
+      paginationNav.setAttribute('aria-label', i18n.t('projects.page_nav'));
+
+      const base = 'w-9 h-9 rounded-full grid place-items-center text-xs font-semibold border transition-colors';
+      const idle = 'bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-white/10 hover:bg-slate-200 dark:hover:bg-white/10 hover:text-slate-900 dark:hover:text-white';
+      const active = 'bg-blue-600 text-white border-blue-500';
+      const off = 'opacity-40 cursor-not-allowed';
+      const pageWord = i18n.t('projects.page_label');
+
+      // 1 … current-1 current current+1 … last
+      const items = [];
+      for (let p = 1; p <= totalPages; p++) {
+        if (p === 1 || p === totalPages || Math.abs(p - currentPage) <= 1) items.push(p);
+        else if (items[items.length - 1] !== '…') items.push('…');
+      }
+
+      const arrow = (dir, disabled) => `
+        <button type="button" data-page="${dir === 'prev' ? currentPage - 1 : currentPage + 1}" ${disabled ? 'disabled' : ''}
+          class="${base} ${idle} ${disabled ? off : ''}" aria-label="${i18n.t(dir === 'prev' ? 'projects.page_prev' : 'projects.page_next')}">
+          <i data-lucide="${dir === 'prev' ? 'chevron-left' : 'chevron-right'}" class="w-4 h-4"></i>
+        </button>`;
+
+      paginationNav.innerHTML =
+        arrow('prev', currentPage === 1) +
+        items.map(p => p === '…'
+          ? `<span class="w-6 text-center text-slate-400 dark:text-slate-500 text-xs select-none" aria-hidden="true">…</span>`
+          : `<button type="button" data-page="${p}" class="${base} ${p === currentPage ? active : idle}" aria-label="${pageWord} ${p}" ${p === currentPage ? 'aria-current="page"' : ''}>${p}</button>`
+        ).join('') +
+        arrow('next', currentPage === totalPages);
+    }
+
+    paginationNav.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-page]');
+      if (!btn || btn.disabled) return;
+      currentPage = parseInt(btn.dataset.page, 10);
+      renderProjects();
+      // Bring the top of the list back into view after changing page
+      const top = projectsGrid.getBoundingClientRect().top + window.scrollY - 140;
+      window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+    });
 
     function openProjectModal(id) {
       const project = getProjectById(id);

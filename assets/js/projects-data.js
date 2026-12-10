@@ -118,35 +118,39 @@ const PROJECTS_DATA = [
   },
   {
     id: "structify",
-    title: "Structify — Algorithm & Data Structure Platform",
+    title: "Structify — Interactive CS Learning Platform",
     category: "web",
-    categoryLabel: { id: "Aplikasi Web", en: "Web Application" },
-    context: "campus",
-    contextLabel: { id: "Eksplorasi Edukasi", en: "Educational Innovation" },
+    categoryLabel: { id: "Aplikasi Web & Mobile", en: "Web & Mobile Platform" },
+    context: "personal",
+    contextLabel: { id: "Platform Edukasi", en: "Learning Platform" },
     award: null,
     status: "In Development",
-    tech: ["Laravel (PHP)", "Blade", "Vite", "JavaScript", "MySQL", "Data Structures"],
-    tags: ["Website", "Laravel", "PHP", "Blade", "JavaScript", "Data Structures", "In Development"],
+    tech: ["Laravel 10 (PHP)", "Laravel Sanctum", "MySQL", "REST API", "Google OAuth", "React.js", "Flutter (Dart)"],
+    tags: ["Website", "Mobile", "Laravel", "React.js", "Flutter", "REST API", "MySQL", "Authentication", "In Development"],
     summary: {
-      id: "Platform web terstruktur untuk memvisualisasikan dan mempelajari algoritma dan struktur data.",
-      en: "Structured web platform engineered to demonstrate and visualize fundamental data structures and algorithms."
+      id: "Platform belajar interaktif untuk struktur data, algoritma, matematika diskrit, dan OOP, lengkap dengan kuis, pelacakan progres, dan forum diskusi.",
+      en: "Interactive learning platform for data structures, algorithms, discrete mathematics, and OOP, with quizzes, progress tracking, and a discussion forum."
     },
     description: {
-      id: "Structify adalah platform web berbasis Laravel (PHP) dengan integrasi JavaScript interaktif untuk membantu mahasiswa memahami konsep abstrak dalam mata kuliah Struktur Data. Menyajikan modul terstruktur untuk representasi array, linked list, stack, queue, dan algoritma sorting.",
-      en: "Structify is a web platform built on Laravel (PHP) with interactive JavaScript front-end components designed to help students grasp abstract computing concepts in Data Structures coursework. Encompasses modules for arrays, linked lists, stacks, queues, and sorting routines."
+      id: "Structify adalah platform belajar ilmu komputer berbasis web dan mobile. Backend-nya dibangun dengan Laravel 10 sebagai REST API (autentikasi Laravel Sanctum dan Google OAuth, basis data MySQL) yang melayani klien React.js dan Flutter. Materi terbagi dalam empat jalur: Struktur Data, Algoritma & Pemrograman, Matematika Diskrit, dan OOP, masing-masing dengan topik, bank soal kuis, dan forum diskusi. Perancangannya didokumentasikan lengkap dengan SRS, ERD, DFD, serta sequence dan use case diagram.",
+      en: "Structify is a web and mobile computer science learning platform. Its backend is a Laravel 10 REST API (Laravel Sanctum and Google OAuth authentication, MySQL database) serving React.js and Flutter clients. Content is organised into four tracks: Data Structures, Algorithms & Programming, Discrete Mathematics, and OOP, each with topics, a quiz question bank, and a discussion forum. The design is documented with an SRS, ERD, DFD, and sequence and use case diagrams."
     },
     keyFeatures: {
       id: [
-        "Backend terstruktur menggunakan Laravel dan arsitektur MVC bersih",
-        "Modul visualisasi langkah demi langkah operasi struktur data",
-        "Sistem kuis dan latihan implementasi kode untuk mahasiswa",
-        "Dokumentasi analitis kompleksitas Big-O untuk setiap algoritma"
+        "Empat jalur belajar dengan topik terurut, dan pelacakan progres serta riwayat kuis per pengguna",
+        "Sistem kuis: bank soal per topik, pengiriman jawaban, skor, dan riwayat percobaan",
+        "Forum diskusi dengan balasan, upvote, dan tag topik",
+        "Autentikasi Laravel Sanctum dengan login Google, reset password, dan manajemen peran",
+        "Panel admin: kelola soal, moderasi pengguna (ban dan promosi), dan analitik",
+        "Dokumentasi perancangan: SRS, ERD, DFD, sequence diagram, dan use case diagram"
       ],
       en: [
-        "Structured backend engineered with Laravel and clean MVC architecture",
-        "Step-by-step visual demonstration modules for data structure operations",
-        "Interactive quiz and coding practice suite for computer science learners",
-        "Analytical Big-O complexity documentation accompanying every algorithm"
+        "Four learning tracks with ordered topics, plus per-user progress tracking and quiz history",
+        "Quiz system: per-topic question bank, answer submission, scoring, and attempt history",
+        "Discussion forum with replies, upvotes, and topic tags",
+        "Laravel Sanctum authentication with Google sign-in, password reset, and role management",
+        "Admin panel: question management, user moderation (ban and promote), and analytics",
+        "Design documentation: SRS, ERD, DFD, sequence diagram, and use case diagram"
       ]
     },
     github: "https://github.com/lioneljevoon12/Structify",
@@ -243,8 +247,8 @@ const PROJECTS_DATA = [
       en: "Salon appointment booking system with native Android client app and Laravel REST API backend."
     },
     description: {
-      id: "D'Salon adalah sistem informasi salon terintegrasi (UKOM RPL). Frontend mobile dikembangkan secara native untuk Android menggunakan Java/Kotlin, terhubung via REST API ke server backend Laravel (PHP) dan basis data relasional MySQL.",
-      en: "D'Salon is an integrated salon management solution developed for vocational competency. The mobile client is natively built for Android using Java/Kotlin, interfacing via REST API with a robust Laravel (PHP) backend and MySQL database."
+      id: "D'Salon adalah sistem informasi salon terintegrasi. Frontend mobile dikembangkan secara native untuk Android menggunakan Java/Kotlin, terhubung via REST API ke server backend Laravel (PHP) dan basis data relasional MySQL.",
+      en: "D'Salon is an integrated salon management solution. The mobile client is natively built for Android using Java/Kotlin, interfacing via REST API with a robust Laravel (PHP) backend and MySQL database."
     },
     keyFeatures: {
       id: [
@@ -269,12 +273,12 @@ const PROJECTS_DATA = [
     title: "Meownesa — Campus Cat Rescue Platform",
     category: "web",
     categoryLabel: { id: "Aplikasi Web", en: "Web Application" },
-    context: "campus",
-    contextLabel: { id: "Proyek Sosial Kampus", en: "Campus Social Platform" },
+    context: "personal",
+    contextLabel: { id: "Platform Komunitas", en: "Community Platform" },
     award: null,
     status: null,
     tech: ["Laravel (PHP)", "Blade", "JavaScript", "Tailwind CSS", "MySQL"],
-    tags: ["Website", "Laravel", "PHP", "Blade", "Tailwind CSS", "Campus Project", "Social"],
+    tags: ["Website", "Laravel", "PHP", "Blade", "Tailwind CSS", "Community", "Social"],
     summary: {
       id: "Platform komunitas kampus untuk mendata, merawat, dan memfasilitasi adopsi kucing terlantar.",
       en: "Campus community platform to catalog, care for stray cats, and coordinate adoptions."
@@ -417,8 +421,8 @@ const PROJECTS_DATA = [
     title: "SMKRevit — Resto & E-Commerce Management",
     category: "web",
     categoryLabel: { id: "Aplikasi Web", en: "Web Application" },
-    context: "campus",
-    contextLabel: { id: "Proyek Vokasi", en: "Vocational Project" },
+    context: "personal",
+    contextLabel: { id: "E-Commerce & Restoran", en: "Restaurant & E-Commerce" },
     award: null,
     status: null,
     tech: ["Laravel (PHP)", "Blade", "MySQL", "Bootstrap"],
@@ -565,15 +569,15 @@ const PROJECTS_DATA = [
     title: "PING! — Cozy Network Simulation & Logic Puzzle Game",
     category: "mobile",
     categoryLabel: { id: "Game Mobile & Edukasi", en: "Mobile & Edu Game" },
-    context: "campus",
-    contextLabel: { id: "Proyek Pemrograman Game", en: "Game Dev Project" },
+    context: "personal",
+    contextLabel: { id: "Game Development", en: "Game Development" },
     award: null,
     status: null,
     tech: ["Godot Engine 4", "GDScript", "Android APK", "AudioStreamGenerator", "Computer Networking"],
     tags: ["Mobile", "Desktop", "Game", "Godot", "GDScript", "Simulation", "Puzzle", "Education", "Computer Networks", "SDGs"],
     summary: {
-      id: "Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan standar kurikulum IT.",
-      en: "A 2D cozy kawaii doodle educational game simulating computer networking concepts through time-attack logic puzzles, aligned with IT curriculum."
+      id: "Game edukasi interaktif 2D bertema jaringan komputer dengan visual cozy kawaii doodle, time-attack logic puzzle, dan simulasi jaringan.",
+      en: "A 2D cozy kawaii doodle educational game simulating computer networking concepts through time-attack logic puzzles."
     },
     description: {
       id: "PING! adalah game simulasi dan teka-teki logika 2D edukatif bertema jaringan komputer yang dikembangkan dengan Godot Engine 4.x (GDScript) untuk Android dan PC. Mengusung semangat SDGs Goal 4 (Pendidikan Berkualitas), game ini mentransformasi materi jaringan yang abstrak (pengkabelan UTP T568A/B, subnetting IPv4 CIDR, routing, hingga 7 OSI Layer & TCP 3-way handshake) menjadi gameplay interaktif yang estetik, hangat, dan ramah pemula lewat metode personifikasi data & perangkat.",
@@ -581,14 +585,14 @@ const PROJECTS_DATA = [
     },
     keyFeatures: {
       id: [
-        "5 Stage Kurikulum Jaringan: Mencakup Physical Layer (kabel Straight/Cross, pin RJ45 T568A/B), Addressing (IPv4 & ARP), Subnetting CIDR, Topologi (Star/Ring/Mesh), hingga Transport Layer & OSI 7 Layer",
+        "5 Stage Materi Jaringan: Mencakup Physical Layer (kabel Straight/Cross, pin RJ45 T568A/B), Addressing (IPv4 & ARP), Subnetting CIDR, Topologi (Star/Ring/Mesh), hingga Transport Layer & OSI 7 Layer",
         "Eksplorasi Top-Down & Contextual Raycast: Kontrol teknisi via Virtual D-Pad / WASD dengan balon interaksi dinamis untuk membuka minigame pemecahan masalah perangkat",
         "Time-Attack & Star Rating: Tantangan batas waktu dinamis dengan evaluasi 1-3 bintang serta sistem 3 HP tanpa efek frustrasi (animasi komikal karakter pusing)",
         "In-Game Guidebook Interaktif: Buku panduan animasi halaman terpadu memuat standar TIA/EIA 568A/B, klasifikasi kelas IP, dan diagram arsitektur jaringan",
         "Audio Synthesizer Prosedural: Engine audio real-time berbasis pure GDScript AudioStreamGenerator dipadukan arsitektur ekspor multiplatform (Android APK & Windows PC)"
       ],
       en: [
-        "5-Stage Networking Curriculum: Encompasses Physical Layer (Straight/Cross sorting, RJ45 crimping), Addressing (IPv4 & ARP), CIDR Subnetting, Topologies (Star/Ring/Mesh), and Transport/OSI 7 Layers",
+        "5-Stage Networking Content: Encompasses Physical Layer (Straight/Cross sorting, RJ45 crimping), Addressing (IPv4 & ARP), CIDR Subnetting, Topologies (Star/Ring/Mesh), and Transport/OSI 7 Layers",
         "Top-Down Exploration & Contextual Raycast: Intuitive technician navigation via Virtual D-Pad / WASD triggering contextual minigames on affected hardware",
         "Time-Attack & Star Rating: Dynamic countdown puzzles with 1-3 star evaluations and a gentle 3-HP system featuring comical screen bounces instead of harsh fail states",
         "Interactive In-Game Guidebook: On-demand animated manual detailing TIA/EIA 568A/B wiring, IP address classes, and networking topology diagrams",
@@ -604,8 +608,8 @@ const PROJECTS_DATA = [
     title: "IMStructified — Data Structures in Python",
     category: "desktop",
     categoryLabel: { id: "Desktop & CLI", en: "Desktop & CLI Tool" },
-    context: "campus",
-    contextLabel: { id: "Akademik & Algoritma", en: "Academics & Algorithms" },
+    context: "personal",
+    contextLabel: { id: "Struktur Data & Algoritma", en: "Data Structures & Algorithms" },
     award: null,
     status: null,
     tech: ["Python", "Data Structures", "OOP", "Algorithm Benchmarks"],
@@ -754,8 +758,8 @@ const PROJECTS_DATA = [
     title: "Hoppy Jumpers — Arcade Platformer Game",
     category: "desktop",
     categoryLabel: { id: "Game Desktop", en: "Desktop Game" },
-    context: "campus",
-    contextLabel: { id: "Proyek UAS Pemrograman", en: "Programming Final Project" },
+    context: "personal",
+    contextLabel: { id: "Game Development", en: "Game Development" },
     award: null,
     status: null,
     tech: ["Python", "Pygame", "OOP", "Parallax Scrolling", "Particle System"],
@@ -765,8 +769,8 @@ const PROJECTS_DATA = [
       en: "Widescreen 2D arcade platformer built with Python Pygame featuring 3 levels, power-ups, and a varied enemy roster."
     },
     description: {
-      id: "Hoppy Jumpers adalah game platformer arcade horizontal 1280x720 yang dibangun dengan Python dan Pygame menggunakan aset Kenney Jumper Pack. Kodenya disusun secara OOP ke dalam modul core (game, level manager, particles, score manager) dan entities (player, enemy, item, platform), lengkap dengan dokumentasi class diagram dan laporan UAS.",
-      en: "Hoppy Jumpers is a 1280x720 horizontal arcade platformer built with Python and Pygame using the Kenney Jumper Pack assets. The code is organised object-orientedly into core modules (game, level manager, particles, score manager) and entities (player, enemy, item, platform), documented with a class diagram and a final-project report."
+      id: "Hoppy Jumpers adalah game platformer arcade horizontal 1280x720 yang dibangun dengan Python dan Pygame menggunakan aset Kenney Jumper Pack. Kodenya disusun secara OOP ke dalam modul core (game, level manager, particles, score manager) dan entities (player, enemy, item, platform), lengkap dengan dokumentasi class diagram.",
+      en: "Hoppy Jumpers is a 1280x720 horizontal arcade platformer built with Python and Pygame using the Kenney Jumper Pack assets. The code is organised object-orientedly into core modules (game, level manager, particles, score manager) and entities (player, enemy, item, platform), documented with a class diagram."
     },
     keyFeatures: {
       id: [
