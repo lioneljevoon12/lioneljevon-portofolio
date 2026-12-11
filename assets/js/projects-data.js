@@ -14,33 +14,35 @@ const PROJECTS_DATA = [
     contextLabel: { id: "Kompetisi Internasional", en: "International Competition" },
     award: "Finalist — Gayatama 5 International Web Technologies Competition 2026",
     status: "Featured",
-    tech: ["Next.js", "TypeScript", "Laravel (PHP)", "Python", "Haversine Algorithm", "Tailwind CSS", "MySQL"],
-    tags: ["Website", "Next.js", "TypeScript", "Laravel", "Python", "Haversine", "Competition", "Team"],
+    tech: ["Next.js", "TypeScript", "Laravel (PHP)", "Tailwind CSS", "Leaflet", "Gemini AI", "Haversine Algorithm"],
+    tags: ["Website", "Next.js", "TypeScript", "Laravel", "Leaflet", "AI", "Haversine", "Competition", "Team"],
     summary: {
-      id: "Platform pencocokan KKN cerdas berbasis algoritma Haversine dan AI untuk optimasi penempatan mahasiswa.",
-      en: "Intelligent community service (KKN) matching platform utilizing Haversine algorithm and AI for optimal placement."
+      id: "Platform KKN yang mempertemukan kebutuhan desa dengan keahlian mahasiswa lewat katalog pos, peta sebaran, aspirasi warga, dan asisten AI.",
+      en: "KKN (community service) platform that connects village needs with student expertise through a needs catalog, a distribution map, resident aspirations, and an AI assistant."
     },
     description: {
-      id: "BaktiNusantara dikembangkan bersama Tim Memasak Bersama Gayatama (MBG) untuk kompetisi Gayatama 5. Frontend dibangun dengan Next.js App Router & TypeScript, sedangkan backend ditenagai Laravel (PHP) dengan modul kalkulasi Haversine dan skrip Python untuk pencocokan kompetensi mahasiswa dengan kriteria desa.",
-      en: "BaktiNusantara was built with Team Memasak Bersama Gayatama (MBG) for the Gayatama 5 competition. The frontend is engineered with Next.js App Router and TypeScript, coupled with a robust Laravel (PHP) REST backend utilizing Haversine distance computations and Python algorithms to match student competencies with village needs."
+      id: "BaktiNusantara dikembangkan bersama Tim Memasak Bersama Gayatama (MBG) untuk kompetisi Gayatama 5. Frontend dibangun dengan Next.js App Router, TypeScript, dan Tailwind CSS dalam dua bahasa (ID dan EN), sedangkan backend REST API ditulis dengan Laravel. Platform ini menyatukan katalog pos kebutuhan KKN desa, peta sebaran berbasis Leaflet, kanal aspirasi warga, portofolio publik hasil KKN, serta portal terpisah untuk mahasiswa, dosen pembimbing, perangkat desa, dan admin. Jarak antara kampus dan desa dihitung dengan rumus Haversine, dan asisten AI Aira membantu pengguna menjelajahi data.",
+      en: "BaktiNusantara was built with Team Memasak Bersama Gayatama (MBG) for the Gayatama 5 competition. The frontend uses Next.js App Router, TypeScript, and Tailwind CSS in two languages (ID and EN), while the REST backend is written in Laravel. The platform brings together a catalog of village KKN needs, a Leaflet-based distribution map, a resident aspiration channel, a public portfolio of KKN results, and separate portals for students, supervising lecturers, village officials, and admins. Campus-to-village distance is computed with the Haversine formula, and the Aira AI assistant helps users explore the data."
     },
     keyFeatures: {
       id: [
-        "Kalkulasi jarak presisi antar lokasi desa dan kampus dengan formula Haversine",
-        "Algoritma AI pencocokan minat, keahlian mahasiswa, dan profil kebutuhan desa",
-        "Frontend modern berbasis Next.js App Router, TypeScript, dan Tailwind CSS",
-        "Dashboard komprehensif untuk pengelola KKN dan peserta mahasiswa"
+        "Katalog pos kebutuhan KKN dengan filter sektor SDG, rumpun jurusan, wilayah, dan status kuota",
+        "Peta sebaran interaktif berbasis Leaflet untuk kampus dan pos KKN, dengan filter provinsi, sektor, dan radius jarak",
+        "Perhitungan jarak kampus ke desa dengan formula Haversine, termasuk estimasi waktu tempuh dan kebutuhan surat izin orang tua",
+        "Kanal aspirasi warga desa dengan pelacakan status tiket, dan galeri portofolio publik hasil KKN",
+        "Portal berbasis peran (mahasiswa, dosen, perangkat desa, admin) dan asisten AI Aira berbasis Gemini"
       ],
       en: [
-        "Precision distance calculation between university and village coordinates using Haversine formula",
-        "AI matching algorithm scoring student competencies against village requirements",
-        "Modern frontend engineered with Next.js App Router, TypeScript, and Tailwind CSS",
-        "Comprehensive dashboard for university administrators and participating students"
+        "KKN needs catalog filterable by SDG sector, major group, region, and quota status",
+        "Interactive Leaflet map of campuses and KKN posts, with province, sector, and distance-radius filters",
+        "Campus-to-village distance via the Haversine formula, including travel-time estimates and parental-permission requirements",
+        "Village resident aspiration channel with ticket status tracking, and a public portfolio gallery of KKN results",
+        "Role-based portals (student, lecturer, village official, admin) and the Gemini-powered Aira AI assistant"
       ]
     },
     github: "https://github.com/NandoAbdillah/GayatamaWeb",
     demo: null,
-    image: "assets/img/portfolio/portfolio-11.webp"
+    image: "assets/img/portfolio/baktinusantara.webp"
   },
   {
     id: "goodang",
@@ -192,7 +194,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/lioneljevoon12/DepSolve-CLI",
     demo: null,
-    image: "assets/img/portfolio/portfolio-1.webp"
+    image: "assets/img/portfolio/depsolve-cli.webp"
   },
   {
     id: "apipicoffee",
@@ -229,7 +231,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/lioneljevoon12/APIPICOFFE",
     demo: null,
-    image: "assets/img/portfolio/portfolio-5.webp"
+    image: "assets/img/portfolio/apipicoffee.webp"
   },
   {
     id: "dsalon",
@@ -270,40 +272,42 @@ const PROJECTS_DATA = [
   },
   {
     id: "meownesa",
-    title: "Meownesa — Campus Cat Rescue Platform",
+    title: "Meownesa — Campus Cat Adoption & Care Platform",
     category: "web",
     categoryLabel: { id: "Aplikasi Web", en: "Web Application" },
     context: "personal",
     contextLabel: { id: "Platform Komunitas", en: "Community Platform" },
     award: null,
     status: null,
-    tech: ["Laravel (PHP)", "Blade", "JavaScript", "Tailwind CSS", "MySQL"],
-    tags: ["Website", "Laravel", "PHP", "Blade", "Tailwind CSS", "Community", "Social"],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Laravel 12 (REST API)", "Laravel Sanctum", "Leaflet", "MySQL"],
+    tags: ["Website", "Next.js", "TypeScript", "Laravel", "REST API", "Leaflet", "Community", "Social"],
     summary: {
-      id: "Platform komunitas kampus untuk mendata, merawat, dan memfasilitasi adopsi kucing terlantar.",
-      en: "Campus community platform to catalog, care for stray cats, and coordinate adoptions."
+      id: "Platform web untuk mendata kucing kampus, memfasilitasi adopsi yang terverifikasi, dan mengelola perawatan lewat dashboard pengurus.",
+      en: "Web platform to catalog campus cats, run verified adoptions, and manage their care through a caretaker dashboard."
     },
     description: {
-      id: "Inisiatif web berbasis kepedulian satwa di lingkungan kampus. Dibangun menggunakan framework Laravel (PHP), Blade templating, dan Tailwind CSS untuk mendata populasi kucing kampus, mencatat status vaksinasi, dan membuka jalur adopsi yang bertanggung jawab.",
-      en: "An animal welfare web platform launched for a university campus. Engineered with Laravel (PHP), Blade templates, and Tailwind CSS to help students catalog resident cats, record medical histories, and coordinate safe adoptions."
+      id: "Meownesa adalah platform informasi populasi dan adopsi kucing kampus yang dikelola bersama komunitas Jaga Satwa. Frontend dibangun dengan Next.js, TypeScript, dan Tailwind CSS, sedangkan backend berupa REST API Laravel 12 dengan autentikasi Sanctum dan verifikasi dua langkah untuk staf. Pengunjung dapat menelusuri direktori kucing dengan filter dan peta lokasi, mengajukan adopsi dan melacak statusnya, membaca artikel, serta berdonasi. Pengurus mengelola data kucing, kesehatan, jadwal pakan, laporan lapangan, proses adopsi, dan pemantauan pasca-adopsi dari dashboard admin.",
+      en: "Meownesa is a campus cat population and adoption platform run together with the Jaga Satwa community. The frontend is built with Next.js, TypeScript, and Tailwind CSS, while the backend is a Laravel 12 REST API with Sanctum authentication and two-step verification for staff. Visitors can browse a cat directory with filters and a location map, apply for adoption and track its status, read articles, and donate. Caretakers manage cat records, health, feeding schedules, field reports, the adoption process, and post-adoption monitoring from the admin dashboard."
     },
     keyFeatures: {
       id: [
-        "Katalog profil kucing dengan foto, nama, lokasi favorit, dan status kesehatan",
-        "Formulir pengajuan adopsi terintegrasi verifikasi pengadopsi",
-        "Forum laporan kucing sakit atau membutuhkan pertolongan medis darurat",
-        "Desain antarmuka bersih dan ramah pengguna dengan Tailwind CSS"
+        "Direktori kucing dengan pencarian, filter kampus, status, dan jenis kelamin, plus peta sebaran lokasi berbasis Leaflet",
+        "Pengajuan adopsi dengan alur verifikasi dan pelacakan status pengajuan",
+        "Dashboard pengurus untuk data kucing, kesehatan, jadwal pakan, laporan lapangan, dan notifikasi",
+        "Pemantauan pasca-adopsi, laporan adopter, dan audit log aktivitas",
+        "Artikel edukasi, halaman donasi, dan keamanan staf dengan verifikasi dua langkah serta manajemen sesi"
       ],
       en: [
-        "Resident cat directory with photos, health status, and campus hangout spots",
-        "Structured adoption application workflow with applicant vetting",
-        "Emergency injury and rescue reporting board for campus volunteers",
-        "Clean, responsive user interface styled with Tailwind CSS"
+        "Cat directory with search and campus, status, and gender filters, plus a Leaflet location map",
+        "Adoption applications with a verification flow and application status tracking",
+        "Caretaker dashboard for cat records, health, feeding schedules, field reports, and notifications",
+        "Post-adoption monitoring, adopter reports, and an activity audit log",
+        "Educational articles, a donation page, and staff security with two-step verification and session management"
       ]
     },
     github: "https://github.com/lioneljevoon12/Meownesa",
     demo: null,
-    image: "assets/img/portfolio/portfolio-6.webp"
+    image: "assets/img/portfolio/meownesa.webp"
   },
   {
     id: "clothesrent",
@@ -488,7 +492,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/lioneljevoon12/Game-Hub",
     demo: null,
-    image: "assets/img/portfolio/portfolio-7.webp"
+    image: "assets/img/portfolio/insertcoin.webp"
   },
   {
     id: "weatherapipi",
@@ -605,40 +609,42 @@ const PROJECTS_DATA = [
   },
   {
     id: "imstructified",
-    title: "IMStructified — Data Structures in Python",
+    title: "IMStructified — Data Structures & Algorithm Visualizer",
     category: "desktop",
-    categoryLabel: { id: "Desktop & CLI", en: "Desktop & CLI Tool" },
+    categoryLabel: { id: "Software Desktop", en: "Desktop Software" },
     context: "personal",
     contextLabel: { id: "Struktur Data & Algoritma", en: "Data Structures & Algorithms" },
     award: null,
     status: null,
-    tech: ["Python", "Data Structures", "OOP", "Algorithm Benchmarks"],
-    tags: ["Desktop & CLI", "Python", "Data Structures", "Algorithms", "Education"],
+    tech: ["Python", "PySide6 (Qt)", "Data Structures", "Algorithm Visualization", "OOP"],
+    tags: ["Desktop & CLI", "Python", "PySide6", "Qt", "Data Structures", "Algorithms", "Visualization"],
     summary: {
-      id: "Implementasi fundamental struktur data klasik dengan pengujian efisiensi memori dan waktu di Python.",
-      en: "Clean Python implementations of classic data structures with algorithmic time and memory benchmarks."
+      id: "Aplikasi desktop PySide6 dengan 10 modul yang memvisualisasikan struktur data, algoritma pengurutan, pohon, antrean, rekursi, dan simulasi.",
+      en: "PySide6 desktop app with 10 modules that visualize data structures, sorting algorithms, trees, queues, recursion, and simulations."
     },
     description: {
-      id: "Koleksi implementasi mandiri struktur data dasar (Linked List, Doubly Linked List, Queue, Binary Search Tree, AVL Tree, Heap) dalam Python murni dengan paradigma Object Oriented Programming (OOP), dilengkapi script benchmark Big-O.",
-      en: "A robust suite of foundational data structure implementations (Linked Lists, Stacks, Queues, BST, AVL Trees, Heaps) written in pure Python using Object-Oriented Programming, coupled with Big-O runtime benchmarks."
+      id: "IMStructified adalah aplikasi desktop berbasis Python dan PySide6 (Qt) dengan tema gelap yang menyatukan sepuluh modul interaktif: sorting suite, binary tree dan expression tree, lima simulasi antrean, rekursi dan backtracking, labirin DFS, linked list dengan kalkulator BigInteger, aplikasi catatan multi-struktur, Conway's Game of Life, serta hash map dan set. Setiap modul punya animasi langkah demi langkah dengan kontrol putar, langkah, ulang, dan kecepatan, dibangun di atas satu base visualizer dan router halaman QStackedWidget.",
+      en: "IMStructified is a dark-themed desktop app built with Python and PySide6 (Qt) that brings together ten interactive modules: a sorting suite, binary and expression trees, five queue simulations, recursion and backtracking, a DFS maze solver, a linked list with a BigInteger calculator, a multi-structure note app, Conway's Game of Life, and hash maps and sets. Every module offers step-by-step animation with play, step, reset, and speed controls, built on a shared base visualizer and a QStackedWidget page router."
     },
     keyFeatures: {
       id: [
-        "Implementasi OOP bersih dan modular untuk 8+ struktur data klasik",
-        "Visualisasi struktur pohon (Tree printing) di konsol terminal",
-        "Perbandingan kecepatan algoritma pencarian dan traversal",
-        "Dokumentasi kode lengkap dengan analisis kompleksitas waktu Big-O"
+        "Sorting suite: merge sort, penghitung inversi, merge 3-way, binary search, dan sort klasik dengan animasi bar chart",
+        "Expression tree: ekspresi infix diubah menjadi pohon biner, dievaluasi, dan ditelusuri inorder, preorder, dan postorder",
+        "Lima simulasi antrean: printer spooler, hot potato, triase IGD, BFS graf 2D, dan runway bandara",
+        "N-Queens, Knight's Tour (heuristik Warnsdorff), knapsack 0/1, dan penyelesai labirin 2D dengan stack DFS",
+        "Linked list dan kalkulator BigInteger, aplikasi catatan multi-linked-list, Game of Life, serta hash map dan set"
       ],
       en: [
-        "Clean, object-oriented implementations of 8+ fundamental data structures",
-        "Console ASCII tree diagram rendering for binary search trees",
-        "Comparative benchmark runner testing search and traversal timings",
-        "Extensive docstrings documenting Big-O time and space complexities"
+        "Sorting suite: merge sort, inversion counter, 3-way merge, binary search, and classic sorts with animated bar charts",
+        "Expression tree: infix expressions turned into binary trees, evaluated, and traversed in-order, pre-order, and post-order",
+        "Five queue simulations: printer spooler, hot potato, ER triage, 2D graph BFS, and airport runway scheduling",
+        "N-Queens, Knight's Tour (Warnsdorff heuristic), 0/1 knapsack, and a 2D maze solver using a DFS stack",
+        "Linked list with a BigInteger calculator, a multi-linked-list note app, Game of Life, and hash maps and sets"
       ]
     },
     github: "https://github.com/lioneljevoon12/Struktur-Data-",
     demo: null,
-    image: "assets/img/portfolio/portfolio-1.webp"
+    image: "assets/img/portfolio/imstructified.webp"
   },
   {
     id: "apotekers",
@@ -794,7 +800,7 @@ const PROJECTS_DATA = [
   },
   {
     id: "alokasi-kos",
-    title: "AlokasiKos — Allowance Allocation Expert System",
+    title: "Alokasi Uang — Allowance Allocation Expert System",
     category: "web",
     categoryLabel: { id: "Aplikasi Web", en: "Web Application" },
     context: "personal",
@@ -808,8 +814,8 @@ const PROJECTS_DATA = [
       en: "Web-based expert system that splits a student's balance into primary, secondary, and tertiary needs, with a step-by-step explanation."
     },
     description: {
-      id: "AlokasiKos adalah sistem pakar pembagi uang harian anak kos yang dikerjakan bersama tim. Pengguna mengisi saldo dan sisa hari sampai uang masuk lagi, lalu sistem menentukan profil pembagian ke tiga pos kebutuhan (primer, sekunder, tersier) beserta alasannya. Website dibangun dengan Laravel, Tailwind CSS, dan Chart.js, sedangkan mesin Naive Bayes dijalankan dengan Python dan menyimpan model serta riwayat di MySQL. Ambang kategori berasal dari survei anak kos, dan sebagian data latih sintetis diberi label jelas di halaman Model. Pendekatan forward chaining dan fuzzy Sugeno juga dieksplorasi dalam prototipe Python.",
-      en: "AlokasiKos is a team-built expert system that splits a boarding student's daily money. Users enter their balance and the days left until their next income, and the system picks an allocation profile across three need categories (primary, secondary, tertiary) together with the reasoning. The website is built with Laravel, Tailwind CSS, and Chart.js, while the Naive Bayes engine runs in Python with the model and history stored in MySQL. Category thresholds come from a survey of boarding students, and the synthetic part of the training data is clearly labelled on the Model page. Forward chaining and fuzzy Sugeno approaches were also explored in a Python prototype."
+      id: "Alokasi Uang adalah sistem pakar pembagi uang harian anak kos yang dikerjakan bersama tim. Pengguna mengisi saldo dan sisa hari sampai uang masuk lagi, lalu sistem menentukan profil pembagian ke tiga pos kebutuhan (primer, sekunder, tersier) beserta alasannya. Website dibangun dengan Laravel, Tailwind CSS, dan Chart.js, sedangkan mesin Naive Bayes dijalankan dengan Python dan menyimpan model serta riwayat di MySQL. Ambang kategori berasal dari survei anak kos, dan sebagian data latih sintetis diberi label jelas di halaman Model. Pendekatan forward chaining dan fuzzy Sugeno juga dieksplorasi dalam prototipe Python.",
+      en: "Alokasi Uang is a team-built expert system that splits a boarding student's daily money. Users enter their balance and the days left until their next income, and the system picks an allocation profile across three need categories (primary, secondary, tertiary) together with the reasoning. The website is built with Laravel, Tailwind CSS, and Chart.js, while the Naive Bayes engine runs in Python with the model and history stored in MySQL. Category thresholds come from a survey of boarding students, and the synthetic part of the training data is clearly labelled on the Model page. Forward chaining and fuzzy Sugeno approaches were also explored in a Python prototype."
     },
     keyFeatures: {
       id: [
@@ -829,7 +835,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/FadhillahM-N-H/sistem_pakar_fw",
     demo: null,
-    image: "assets/img/portfolio/portfolio-8.webp"
+    image: "assets/img/portfolio/alokasi-kos.webp"
   },
   {
     id: "masakin",
