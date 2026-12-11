@@ -1,6 +1,6 @@
 /**
  * Centralized Projects Data for Lionel Jevon's Portfolio
- * 21 Projects across Web, Mobile, and Desktop & CLI
+ * 23 Projects across Web, Mobile, and Desktop & CLI
  * Verified directly against GitHub repositories & actual source code.
  */
 
@@ -791,6 +791,84 @@ const PROJECTS_DATA = [
     github: null,
     demo: null,
     image: "assets/img/portfolio/hoppy-jumpers.webp"
+  },
+  {
+    id: "alokasi-kos",
+    title: "AlokasiKos — Allowance Allocation Expert System",
+    category: "web",
+    categoryLabel: { id: "Aplikasi Web", en: "Web Application" },
+    context: "personal",
+    contextLabel: { id: "Sistem Pakar & AI (Tim)", en: "Expert System & AI (Team)" },
+    award: null,
+    status: null,
+    tech: ["Laravel (PHP)", "Python", "Naive Bayes", "MySQL", "Tailwind CSS", "Chart.js", "Google OAuth"],
+    tags: ["Website", "Laravel", "PHP", "Python", "AI", "Expert System", "Naive Bayes", "Forward Chaining", "Team"],
+    summary: {
+      id: "Sistem pakar berbasis web yang membagi saldo anak kos ke kebutuhan primer, sekunder, dan tersier lengkap dengan penjelasan tiap langkah.",
+      en: "Web-based expert system that splits a student's balance into primary, secondary, and tertiary needs, with a step-by-step explanation."
+    },
+    description: {
+      id: "AlokasiKos adalah sistem pakar pembagi uang harian anak kos yang dikerjakan bersama tim. Pengguna mengisi saldo dan sisa hari sampai uang masuk lagi, lalu sistem menentukan profil pembagian ke tiga pos kebutuhan (primer, sekunder, tersier) beserta alasannya. Website dibangun dengan Laravel, Tailwind CSS, dan Chart.js, sedangkan mesin Naive Bayes dijalankan dengan Python dan menyimpan model serta riwayat di MySQL. Ambang kategori berasal dari survei anak kos, dan sebagian data latih sintetis diberi label jelas di halaman Model. Pendekatan forward chaining dan fuzzy Sugeno juga dieksplorasi dalam prototipe Python.",
+      en: "AlokasiKos is a team-built expert system that splits a boarding student's daily money. Users enter their balance and the days left until their next income, and the system picks an allocation profile across three need categories (primary, secondary, tertiary) together with the reasoning. The website is built with Laravel, Tailwind CSS, and Chart.js, while the Naive Bayes engine runs in Python with the model and history stored in MySQL. Category thresholds come from a survey of boarding students, and the synthetic part of the training data is clearly labelled on the Model page. Forward chaining and fuzzy Sugeno approaches were also explored in a Python prototype."
+    },
+    keyFeatures: {
+      id: [
+        "Konsultasi cepat: isi saldo dan sisa hari (format seperti \"Rp 500.000\" diterima), hasil langsung disertai penjelasan",
+        "Mesin Naive Bayes yang menghitung peluang tiap profil pembagian dari data latih",
+        "Halaman Model yang transparan: aturan, ambang kategori, dan asal data latih (survei atau sintetis)",
+        "Riwayat konsultasi dengan statistik dan grafik, serta akun pengguna dengan login Google",
+        "Halaman admin dengan ringkasan data dan ekspor ke Excel"
+      ],
+      en: [
+        "Quick consultation: enter balance and remaining days (inputs like \"Rp 500.000\" are accepted) and get the result with its explanation",
+        "Naive Bayes engine computing the probability of each allocation profile from training data",
+        "Transparent Model page: rules, category thresholds, and the source of the training data (survey or synthetic)",
+        "Consultation history with statistics and charts, plus user accounts with Google sign-in",
+        "Admin page with data overview and Excel export"
+      ]
+    },
+    github: "https://github.com/FadhillahM-N-H/sistem_pakar_fw",
+    demo: null,
+    image: "assets/img/portfolio/portfolio-8.webp"
+  },
+  {
+    id: "masakin",
+    title: "Masakin — Offline Indonesian Recipe App",
+    category: "mobile",
+    categoryLabel: { id: "Aplikasi Mobile", en: "Mobile Application" },
+    context: "personal",
+    contextLabel: { id: "Android Native", en: "Native Android" },
+    award: null,
+    status: null,
+    tech: ["Kotlin", "Jetpack Compose", "Material 3", "Room (SQLite)", "Coroutines & Flow", "CameraX", "ML Kit"],
+    tags: ["Mobile", "Android", "Kotlin", "Jetpack Compose", "Room", "MVVM", "Offline-First", "ML Kit"],
+    summary: {
+      id: "Aplikasi resep masakan Indonesia offline-first untuk Android: masukkan bahan di kulkas, dapatkan resep yang bisa langsung dimasak.",
+      en: "Offline-first Indonesian recipe app for Android: enter what is in your fridge and get recipes you can cook right now."
+    },
+    description: {
+      id: "Masakin adalah aplikasi resep masakan Indonesia untuk Android yang berjalan sepenuhnya offline, tanpa akun dan tanpa backend. Pembedanya: pengguna memasukkan bahan yang ada di kulkas, lalu Masakin merekomendasikan resep yang bisa dimasak, diurutkan dari bahan yang paling lengkap. Dibangun dengan Kotlin native, Jetpack Compose dan Material 3, arsitektur MVVM dengan aliran data satu arah (Room, Repository, ViewModel, Composable), dan 40 resep dalam 4 kategori. Aplikasi tidak meminta izin internet, hanya getar dan kamera untuk fitur pindai bahan.",
+      en: "Masakin is an Indonesian recipe app for Android that runs fully offline, with no account and no backend. Its twist: users enter the ingredients in their fridge and Masakin recommends recipes they can cook, ranked by how complete the ingredients are. Built with native Kotlin, Jetpack Compose and Material 3, an MVVM architecture with unidirectional data flow (Room, Repository, ViewModel, Composable), and 40 recipes across 4 categories. The app asks for no internet permission, only vibration and the camera for the ingredient scan feature."
+    },
+    keyFeatures: {
+      id: [
+        "Kulkas pintar: input bahan dengan autocomplete, resep cocok muncul dengan persentase kecocokan dan bisa disaring (siap masak, maksimal 1 atau 2 bahan kurang)",
+        "Detail resep dengan skala porsi 1-20 dan konversi satuan asli ke metrik (sdm, sdt, cup menjadi g atau ml)",
+        "Mode masak: satu langkah per layar, layar tetap menyala, hingga 5 timer paralel, tombol volume dan lambaian tangan di sensor jarak untuk pindah langkah",
+        "Daftar belanja yang menggabungkan bahan dari beberapa resep secara otomatis, plus saran pengganti bahan dan acak resep",
+        "Pindai bahan (eksperimental) dengan CameraX dan ML Kit yang berjalan offline, dan filter resep berdasarkan daerah, tingkat kesulitan, pedas, dan teknik masak"
+      ],
+      en: [
+        "Smart fridge: ingredient input with autocomplete, matching recipes shown with a match percentage and filterable (ready to cook, at most 1 or 2 missing)",
+        "Recipe detail with 1-20 portion scaling and original-to-metric unit conversion (tbsp, tsp, cups to g or ml)",
+        "Cooking mode: one step per screen, screen kept awake, up to 5 parallel timers, volume keys and a hand wave over the proximity sensor to change steps",
+        "Shopping list that merges ingredients from several recipes automatically, plus ingredient substitution suggestions and a random recipe pick",
+        "Experimental ingredient scan with CameraX and on-device ML Kit, and recipe filters by region, difficulty, spice level, and cooking technique"
+      ]
+    },
+    github: "https://github.com/lioneljevoon12/Masakin",
+    demo: null,
+    image: "assets/img/portfolio/masakin.webp"
   }
 ];
 
