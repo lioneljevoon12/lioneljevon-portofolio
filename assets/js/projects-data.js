@@ -1,6 +1,6 @@
 /**
  * Centralized Projects Data for Lionel Jevon's Portfolio
- * 23 Projects across Web, Mobile, and Desktop & CLI
+ * 24 Projects across Web, Mobile, and Desktop & CLI
  * Verified directly against GitHub repositories & actual source code.
  */
 
@@ -885,6 +885,45 @@ const PROJECTS_DATA = [
     github: "https://github.com/lioneljevoon12/PilahIn",
     demo: null,
     image: "assets/img/portfolio/pilahin.webp"
+  },
+  {
+    id: "tracelag",
+    title: "TraceLag — Explainable Android Lag Diagnostics",
+    category: "mobile",
+    categoryLabel: { id: "Aplikasi Mobile", en: "Mobile Application" },
+    context: "personal",
+    contextLabel: { id: "Sistem Pakar & AI", en: "Expert System & AI" },
+    award: null,
+    status: null,
+    tech: ["Kotlin", "Jetpack Compose", "Material 3", "Fuzzy Sugeno", "Certainty Factor", "OkHttp", "Kotlinx Serialization"],
+    tags: ["Mobile", "Android", "Kotlin", "Jetpack Compose", "AI", "Expert System", "Fuzzy Sugeno", "Certainty Factor", "Offline-First"],
+    summary: {
+      id: "Aplikasi Android offline-first untuk mendiagnosis penyebab HP lemot dengan Fuzzy Sugeno, Certainty Factor, dan panel Trace yang menjelaskan alur perhitungannya.",
+      en: "Offline-first Android app that diagnoses why a phone lags using Fuzzy Sugeno, Certainty Factor, and a Trace panel explaining every step of the score."
+    },
+    description: {
+      id: "TraceLag adalah aplikasi Android native (Kotlin, Jetpack Compose, Material 3) untuk mendiagnosis penyebab HP Android 10+ terasa lemot akibat masalah software atau pola penggunaan. Aplikasi membaca telemetri lokal (sisa penyimpanan, pemakaian RAM, suhu dan level baterai) lalu menggabungkannya dengan 24 gejala dan 8 diagnosis lewat mesin Fuzzy Sugeno serta Certainty Factor yang berjalan lokal. Pengguna bisa menulis keluhan bebas (diterjemahkan oleh LLM ke chip gejala yang wajib ditinjau ulang, dengan fallback ekstraktor kata kunci offline) atau memilih gejala manual 100% offline. Hasilnya disertai solusi generik Android 10+ tanpa trik RAM booster dan panel Trace Penalaran yang membuka semua angka perhitungannya.",
+      en: "TraceLag is a native Android app (Kotlin, Jetpack Compose, Material 3) that diagnoses why an Android 10+ phone feels slow due to software or usage patterns. It reads local telemetry (free storage, RAM usage, battery temperature and level) and combines it with 24 symptoms and 8 diagnoses through an on-device Fuzzy Sugeno and Certainty Factor engine. Users can describe the issue in plain Indonesian (translated by an LLM into structured symptom chips they review first, with an offline keyword-extractor fallback) or pick symptoms manually 100% offline. Results show generic Android 10+ fixes without RAM-booster claims, plus a Trace panel exposing the full reasoning breakdown."
+    },
+    keyFeatures: {
+      id: [
+        "Auto-scan telemetri lokal (StatFs, ActivityManager, BatteryManager) yang dihitung dengan Fuzzy Sugeno menjadi indeks kesehatan 0–100 (Aman, Waspada, Kritis)",
+        "Mesin inferensi lokal berbasis Certainty Factor dengan 24 gejala dan 8 diagnosis, termasuk klarifikasi dinamis saat keyakinan awal masih di bawah 70%",
+        "Mode Curhat dengan penerjemah LLM ke chip gejala terstruktur yang wajib ditinjau ulang, penanganan negasi, dan fallback kata kunci offline otomatis",
+        "Mode Manual 100% offline, deteksi keluhan hardware di luar domain, serta riwayat diagnosa lokal (maksimal 10 sesi terakhir)",
+        "Panel Trace Penalaran transparan berisi skor Fuzzy, derajat keanggotaan, dan kontribusi bobot CF per gejala, lengkap dengan tombol salin laporan"
+      ],
+      en: [
+        "On-device telemetry auto-scan (StatFs, ActivityManager, BatteryManager) scored by Fuzzy Sugeno into a 0–100 health index (Safe, Warning, Critical)",
+        "Local Certainty Factor inference engine with 24 symptoms and 8 diagnoses, plus dynamic clarification questions when top confidence is below 70%",
+        "Free-text complaint mode translating Indonesian input via an LLM into reviewable symptom chips, with negation handling and an automatic offline keyword fallback",
+        "100% offline manual mode, out-of-domain hardware keyword warning, and local diagnosis history (up to the last 10 sessions)",
+        "Transparent Trace panel exposing Fuzzy scores, membership degrees, and per-symptom CF contributions, with a one-tap copy report button"
+      ]
+    },
+    github: "https://github.com/lioneljevoon12/TraceLag",
+    demo: null,
+    image: "assets/img/portfolio/tracelag.webp"
   }
 ];
 
