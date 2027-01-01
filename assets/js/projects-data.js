@@ -354,40 +354,42 @@ const PROJECTS_DATA = [
   },
   {
     id: "dsalon",
-    title: "D'Salon — Salon Booking & Management App",
+    title: "D'Salon — Offline-First Salon POS & Management App",
     category: "mobile",
-    categoryLabel: { id: "Aplikasi Mobile & Web", en: "Mobile & Web Ecosystem" },
+    categoryLabel: { id: "Aplikasi Mobile", en: "Mobile Application" },
     context: "business",
-    contextLabel: { id: "Aplikasi Bisnis", en: "Business Application" },
+    contextLabel: { id: "POS & Bisnis Offline", en: "Offline POS & Business" },
     award: null,
     status: null,
-    tech: ["Android (Java/Kotlin)", "Laravel (PHP)", "REST API", "MySQL"],
-    tags: ["Mobile", "Android", "Java", "Kotlin", "Laravel", "PHP", "REST API", "Business"],
+    tech: ["Android (Java)", "XML & ViewBinding", "Room (SQLite)", "PBKDF2 Auth", "Excel (.xlsx)", "ZIP Backup"],
+    tags: ["Mobile", "Android", "Java", "Room", "SQLite", "POS", "Offline-First", "Business"],
     summary: {
-      id: "Aplikasi reservasi salon dengan klien Android native dan backend REST API Laravel.",
-      en: "Salon appointment booking system with native Android client app and Laravel REST API backend."
+      id: "Aplikasi kasir (POS) dan manajemen salon Android 100% offline dengan SQLite/Room, booking & antrean, komisi pekerja otomatis, dan struk thermal/PDF/WA.",
+      en: "100% offline Android salon POS and management app powered by SQLite/Room, with bookings & queues, automated staff commissions, and thermal/PDF/WhatsApp receipts."
     },
     description: {
-      id: "D'Salon adalah sistem informasi salon. Aplikasi mobile-nya native Android (Java/Kotlin) dan terhubung lewat REST API ke backend Laravel (PHP) dengan database MySQL.",
-      en: "D'Salon is an integrated salon management solution. The mobile client is natively built for Android using Java/Kotlin, interfacing via REST API with a robust Laravel (PHP) backend and MySQL database."
+      id: "D'Salon v2 adalah aplikasi Android native (Java, XML, ViewBinding) untuk operasional salon tanpa server dan tanpa internet. Seluruh data tersimpan di Room/SQLite lokal dengan 17 tabel (mode WAL, foreign keys, dan soft delete), lengkap dengan login multi-peran (owner, kasir, stylist) berbasis PIN yang di-hash PBKDF2. Fitur utamanya mencakup kasir (POS) dengan diskon, voucher, pajak 11%, tip bebas pajak, split payment/DP, komisi pekerja otomatis, booking dan antrean harian, cetak struk thermal, ekspor PDF/WhatsApp, ekspor/impor Excel (.xlsx), serta backup/restore arsip .zip dengan checksum SHA-256.",
+      en: "D'Salon v2 is a native Android app (Java, XML, ViewBinding) built for day-to-day salon operations without a server or internet connection. Everything lives in a local 17-table Room/SQLite database (WAL mode, foreign keys, and soft deletes), secured with multi-role PIN login (owner, cashier, stylist) hashed with PBKDF2. Key capabilities include a POS checkout with discounts, vouchers, 11% tax, tax-free tips, split/DP payments, automated staff commissions, daily bookings and queues, thermal receipt printing, PDF/WhatsApp sharing, Excel (.xlsx) import/export, and SHA-256-verified .zip backup and restore."
     },
     keyFeatures: {
       id: [
-        "Aplikasi Android native dengan navigasi dan tampilan yang responsif",
-        "Backend REST API dengan Laravel (PHP) dan MySQL",
-        "Booking jadwal dengan pilihan stylist dan jam perawatan",
-        "Dashboard admin web untuk memantau kalender reservasi harian"
+        "100% offline dengan Room/SQLite (17 tabel, mode WAL, foreign keys aktif) dan nominal uang integer rupiah bebas galat pecahan",
+        "Kasir (POS) lengkap: shift buka/tutup, diskon item & nota, kode voucher, pajak DPP 11%, tip pekerja bebas pajak, serta pembayaran DP/split",
+        "Katalog layanan & produk dengan durasi, stok retail, dan resolusi komisi pekerja bertingkat (override layanan, default layanan, default staf)",
+        "Login multi-peran (owner, kasir, stylist) dengan PIN ter-hash PBKDF2 + recovery key, plus manajemen booking dan antrean harian",
+        "Struk transaksi siap cetak thermal, bagikan PDF, kirim via WhatsApp, ekspor/impor Excel (.xlsx), dan backup/restore .zip dengan validasi SHA-256"
       ],
       en: [
-        "Native Android client application with smooth responsive mobile UX",
-        "RESTful API backend engineered with Laravel (PHP) & MySQL",
-        "Self-service appointment booking with stylist selection and time slots",
-        "Web administration dashboard to oversee daily salon reservation schedules"
+        "100% offline Room/SQLite architecture (17 tables, WAL mode, enforced foreign keys) using integer rupiah arithmetic for exact totals",
+        "Full POS workflow: cash shifts, item/order discounts, vouchers, 11% tax calculation, tax-free staff tips, and DP/split payments",
+        "Service & retail product catalog with durations, stock tracking, and tiered commission rules (per-pair override, service default, staff default)",
+        "Multi-role PIN login (owner, cashier, stylist) hashed with PBKDF2 plus recovery key, alongside daily booking and queue tracking",
+        "Receipts ready for thermal printing, PDF sharing, and WhatsApp dispatch, plus Excel (.xlsx) import/export and SHA-256-verified .zip backup/restore"
       ]
     },
     github: "https://github.com/lioneljevoon12/D-Salon-Salon-Management",
     demo: null,
-    image: "assets/img/portfolio/portfolio-5.webp"
+    image: "assets/img/portfolio/dsalon.webp"
   },
   {
     id: "clothesrent",
