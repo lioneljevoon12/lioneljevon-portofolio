@@ -274,7 +274,7 @@ const PROJECTS_DATA = [
     },
     github: "https://github.com/lioneljevoon12/Goodang",
     demo: null,
-    image: "assets/img/portfolio/portfolio-4.webp"
+    image: "assets/img/portfolio/goodang.webp"
   },
   {
     id: "iknownotes",
