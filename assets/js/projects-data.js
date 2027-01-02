@@ -432,40 +432,42 @@ const PROJECTS_DATA = [
   },
   {
     id: "weatherapipi",
-    title: "WeatherAPIPI — Live Weather Forecast",
+    title: "WeatherAPIPI — Weather, BMKG Quakes & 3D Globe",
     category: "mobile",
     categoryLabel: { id: "Aplikasi Mobile & Web", en: "Mobile & Web Ecosystem" },
     context: "personal",
     contextLabel: { id: "Fullstack Mobile", en: "Fullstack Mobile" },
     award: null,
     status: null,
-    tech: ["Flutter (Dart)", "Laravel (PHP Backend)", "OpenWeather API", "REST API"],
-    tags: ["Mobile", "Flutter", "Dart", "Laravel", "PHP", "REST API"],
+    tech: ["Flutter (Dart)", "Laravel (PHP)", "Open-Meteo API", "BMKG Open Data", "flutter_map", "flutter_earth_globe", "REST API"],
+    tags: ["Mobile", "Flutter", "Dart", "Laravel", "PHP", "Open-Meteo", "BMKG", "3D Globe", "REST API"],
     summary: {
-      id: "Aplikasi prakiraan cuaca real-time dengan klien mobile Flutter dan backend Laravel.",
-      en: "Real-time weather forecast application with a Flutter mobile client and Laravel backend API."
+      id: "Aplikasi cuaca, kualitas udara (AQI), perbandingan 2 kota, dan pantauan gempa BMKG lengkap dengan peta dan globe 3D, ditenagai Flutter dan backend Laravel.",
+      en: "Weather, air-quality (AQI), 2-city comparison, and BMKG earthquake tracker with interactive maps and a 3D globe, built with Flutter and a Laravel backend."
     },
     description: {
-      id: "WeatherAPIPI terdiri dari aplikasi mobile Flutter (Dart) dan backend Laravel (PHP) yang menyimpan cache data cuaca dari OpenWeather API. Aplikasi menampilkan prakiraan per jam, indeks atmosfer, dan lokasi yang terdeteksi otomatis.",
-      en: "WeatherAPIPI pairs an intuitive Flutter (Dart) mobile app with a Laravel (PHP) backend service caching OpenWeather API responses. Displays hourly weather timelines, atmospheric indexes, and automatic GPS geolocation."
+      id: "WeatherAPIPI memadukan aplikasi mobile Flutter (Dart) dengan backend Laravel (PHP) yang menyimpan cache dan mengolah data dari Open-Meteo (cuaca, US AQI, geocoding), Nominatim OpenStreetMap, dan data terbuka resmi BMKG. Selain prakiraan harian dan peringatan kualitas udara, pengguna bisa membandingkan 2 kota berdampingan, memantau gempa M 5.0+ atau dirasakan langsung di peta (flutter_map), serta menjelajahi sebaran kota dan gempa lewat Globe 3D (flutter_earth_globe).",
+      en: "WeatherAPIPI pairs a Flutter (Dart) mobile app with a Laravel (PHP) backend that caches and serves data from Open-Meteo (weather, US AQI, geocoding), OpenStreetMap Nominatim, and official BMKG open data. Alongside forecasts and air-quality alerts, users can compare two cities side by side, track M 5.0+ and felt earthquakes on an interactive map (flutter_map), and explore cities and quakes on a 3D globe (flutter_earth_globe)."
     },
     keyFeatures: {
       id: [
-        "Aplikasi mobile lintas platform dengan Flutter dan Dart",
-        "Backend Laravel (PHP) untuk cache API dan pengaturan konfigurasi",
-        "Prakiraan per jam dan proyeksi 7 hari ke depan",
-        "Data lengkap: kelembapan, tekanan udara, indeks UV, dan arah angin"
+        "Cuaca terkini, suhu terasa, kualitas udara (US AQI) dengan peringatan sensitif, deteksi lokasi GPS, dan penyimpanan cache lokal",
+        "Bandingkan 2 kota berdampingan: suhu, terasa seperti, kelembapan, angin, peluang hujan, indeks UV, dan US AQI",
+        "Pantauan Gempa BMKG (M 5.0+, dirasakan, dan peringatan cuaca) dengan status potensi tsunami serta titik lokasi di peta (flutter_map)",
+        "Visualisasi Globe 3D (flutter_earth_globe) untuk melihat penanda kota favorit dan titik gempa BMKG secara interaktif",
+        "Backend REST API Laravel (PHP) untuk cuaca per kota/koordinat, riwayat, tren, pencarian kota, data BMKG, dan metadata radar"
       ],
       en: [
-        "Cross-platform mobile application built with Flutter & Dart",
-        "Laravel (PHP) backend service for API caching and request throttling",
-        "Hourly weather timeline and comprehensive 7-day forecast projections",
-        "Metric cards: humidity, atmospheric pressure, UV index, and wind speeds"
+        "Current weather, feels-like temperature, US AQI with sensitivity alerts, GPS location lookup, and local response caching",
+        "Side-by-side 2-city comparison covering temperature, feels-like, humidity, wind, rain chance, UV index, and US AQI",
+        "BMKG earthquake feed (M 5.0+, felt quakes, and weather alerts) with tsunami status and interactive epicenter mapping (flutter_map)",
+        "Interactive 3D Globe view (flutter_earth_globe) displaying saved cities and BMKG earthquake markers",
+        "Laravel (PHP) REST API backend serving city/coordinate weather, history, trends, city search, BMKG endpoints, and radar metadata"
       ]
     },
     github: "https://github.com/lioneljevoon12/WeatherAPIPI",
     demo: null,
-    image: "assets/img/portfolio/portfolio-6.webp"
+    image: "assets/img/portfolio/weatherapipi.webp"
   },
   {
     id: "meownesa",
